@@ -2,7 +2,7 @@
 
 Neoficiální prototyp průvodce po Rakovníku a okolí. Na mapě je 41 zajímavých míst s fotkou a popisem v češtině a angličtině, u pěti míst je i zvukový výklad. Plánovač připraví okruh od informačního centra pěšky nebo na kole, ve třech délkách.
 
-Aplikace: https://looby00.github.io/rakovnicko/
+Aplikace: https://rakovnicko.github.io/
 
 ## Zdroje a licence
 
