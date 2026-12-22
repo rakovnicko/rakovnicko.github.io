@@ -14,7 +14,14 @@
   const test = ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname);
   let naposledy = 0, odesila = false, zapocteno = false;
   try {
-    // Volba ze stránky s grafem: moje zařízení nepočítat.
+    // Aplikace běží na různých doménách, volba se proto dá nastavit i odkazem ?nepocitat=1 (zpět ?nepocitat=0).
+    const url = new URL(location.href), volba = url.searchParams.get("nepocitat");
+    if (volba === "1" || volba === "0") {
+      if (volba === "1") localStorage.setItem("navstevy-nepocitat", "1"); else localStorage.removeItem("navstevy-nepocitat");
+      url.searchParams.delete("nepocitat");
+      history.replaceState(history.state, "", url);
+      alert(volba === "1" ? "Návštěvy z tohoto zařízení se teď nepočítají." : "Návštěvy z tohoto zařízení se zase počítají.");
+    }
     if (localStorage.getItem("navstevy-nepocitat")) return;
     naposledy = Number(localStorage.getItem(KLIC)) || 0;
   } catch { /* soukromý režim */ }

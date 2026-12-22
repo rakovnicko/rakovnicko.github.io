@@ -45,7 +45,8 @@ svg text.hodnota { fill: var(--text); font-weight: 600; }
 .dny .sloupec { cursor: pointer; }
 .sloupec .pole { fill: transparent; }
 .sloupec:hover .pole, .sloupec:focus-visible .pole, .sloupec.vybrany .pole { fill: var(--mrizka); opacity: .6; }
-button:focus-visible, summary:focus-visible { outline: 2px solid var(--rakovnicko); outline-offset: 2px; }
+a { color: inherit; }
+button:focus-visible, summary:focus-visible, a:focus-visible { outline: 2px solid var(--rakovnicko); outline-offset: 2px; }
 #bublina { position: fixed; z-index: 5; pointer-events: none; background: var(--karta); border: 1px solid var(--osa); border-radius: 8px; padding: 8px 11px; font-size: 13px; box-shadow: 0 4px 16px rgba(0,0,0,.18); }
 #bublina div { color: var(--text-2); white-space: nowrap; }
 #bublina b { color: var(--text); }
@@ -88,6 +89,7 @@ summary { cursor: pointer; }
     <details class="karta"><summary>Čísla v tabulce</summary><div class="tabulka" id="tabulka"></div></details>
   </div>
   <button type="button" class="tl" id="nepocitat"></button>
+  <p class="pozn">Osm ozdob má vlastní nastavení: <a href="https://looby00.github.io/osm-ozdob/?nepocitat=1">nepočítat toto zařízení</a>, <a href="https://looby00.github.io/osm-ozdob/?nepocitat=0">zase počítat</a>.</p>
   <p class="pozn">Návštěva je otevření aplikace. Návrat po více než 30 minutách se počítá jako nová. Časy jsou v pražském čase.</p>
 </main>
 <div id="bublina" hidden></div>
@@ -258,10 +260,10 @@ for (const id of ["obdobi", "aplikace"]) $(`#${id}`).addEventListener("click", (
 });
 $("#cele").addEventListener("click", () => { stav.den = null; vykresli(); });
 
-// Obě aplikace i tahle stránka běží na stejné doméně, volba proto platí pro obě.
+// Platí jen pro Rakovnicko, které běží na stejné doméně. Osm ozdob má odkazy ?nepocitat.
 const NEPOCITAT = "navstevy-nepocitat";
 function popisVolby() {
-  $("#nepocitat").textContent = localStorage.getItem(NEPOCITAT) ? "Toto zařízení se nepočítá. Zase počítat" : "Nepočítat návštěvy z tohoto zařízení";
+  $("#nepocitat").textContent = localStorage.getItem(NEPOCITAT) ? "Rakovnicko toto zařízení nepočítá. Zase počítat" : "Nepočítat toto zařízení v Rakovnicku";
 }
 $("#nepocitat").addEventListener("click", () => {
   if (localStorage.getItem(NEPOCITAT)) localStorage.removeItem(NEPOCITAT); else localStorage.setItem(NEPOCITAT, "1");
