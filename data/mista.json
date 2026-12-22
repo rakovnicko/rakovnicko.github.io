@@ -169,7 +169,7 @@
    ],
    "kdysi": {
     "soubor": "dum-husovo-55",
-    "w": 1167,
+    "w": 1165,
     "h": 1205,
     "obdobi": {
      "cs": "kresba renesanční podoby před přestavbou v 80. letech 19. století",
@@ -283,8 +283,8 @@
    ],
    "kdysi": {
     "soubor": "dum-frantiska-otty",
-    "w": 1067,
-    "h": 1207,
+    "w": 1079,
+    "h": 1154,
     "obdobi": {
      "cs": "přelom 19. a 20. století, s Ottovým mydlářstvím (odhad)",
      "en": "around 1900, with Otta's soap shop (estimate)"
@@ -335,7 +335,7 @@
    "kdysi": {
     "soubor": "radnice",
     "w": 1108,
-    "h": 1564,
+    "h": 1528,
     "obdobi": {
      "cs": "AI rekonstrukce: radnice na počátku 19. století",
      "en": "AI reconstruction: the town hall in the early 19th century"
@@ -584,7 +584,7 @@
    "kdysi": {
     "soubor": "prazska-brana",
     "w": 922,
-    "h": 1241,
+    "h": 1250,
     "obdobi": {
      "cs": "kolem roku 1900 (odhad)",
      "en": "around 1900 (estimate)"
@@ -757,7 +757,7 @@
    "kdysi": {
     "soubor": "vysoka-brana",
     "w": 900,
-    "h": 1368,
+    "h": 1505,
     "obdobi": {
      "cs": "rok neznámý",
      "en": "year unknown"
@@ -896,8 +896,8 @@
    ],
    "kdysi": {
     "soubor": "ceska-chalupa",
-    "w": 1200,
-    "h": 747,
+    "w": 1010,
+    "h": 799,
     "obdobi": {
      "cs": "rok neznámý",
      "en": "year unknown"
@@ -1158,8 +1158,8 @@
    "id": "pomnik-burianu",
    "oblast": "mesto",
    "kat": "sakralni",
-   "lat": 50.1076,
-   "lon": 13.724,
+   "lat": 50.109,
+   "lon": 13.7252,
    "vaha": 1,
    "poradi": 24,
    "zastavka": 3,
@@ -1182,7 +1182,7 @@
    "kdysi": {
     "soubor": "pomnik-burianu",
     "w": 1200,
-    "h": 871,
+    "h": 920,
     "obdobi": {
      "cs": "krátce po postavení (odhad)",
      "en": "shortly after it was built (estimate)"
@@ -1227,7 +1227,7 @@
    "kdysi": {
     "soubor": "kostel-sv-jilji",
     "w": 1200,
-    "h": 646,
+    "h": 677,
     "obdobi": {
      "cs": "AI rekonstrukce: bitva u kostela 1. 11. 1620",
      "en": "AI reconstruction: the battle by the church, 1 November 1620"
@@ -1278,6 +1278,21 @@
     "cs": {
      "soubor": "media/audio/pivovar-rakovnik.mp3",
      "delka": 28
+    }
+   },
+   "kdysi": {
+    "soubor": "pivovar-rakovnik",
+    "w": 1200,
+    "h": 766,
+    "obdobi": {
+     "cs": "AI rekonstrukce: pivovar před rekonstrukcí",
+     "en": "AI reconstruction: the brewery before its renovation"
+    },
+    "stary": {
+     "autor": "Jiří Petrbok za pomocí AI"
+    },
+    "dnes": {
+     "autor": "zaslal Jiří Petrbok"
     }
    }
   },
