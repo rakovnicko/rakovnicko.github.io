@@ -623,9 +623,9 @@ function navigaceUrl(m) {
   return `https://www.google.com/maps/dir/?api=1&destination=${m.lat},${m.lon}&travelmode=${rezim}`;
 }
 
-// Náhled v seznamu ukazuje stejnou fotku jako detail místa.
+// Čtvercový náhled v seznamu je ořezaný ručně tak, aby bylo vidět to hlavní (věže, průčelí).
 function nahledMista(m) {
-  return m.kdysi ? `media/kdysi/${m.kdysi.soubor}-dnes-s.webp` : `media/foto/${m.foto.soubor}-s.webp`;
+  return `media/nahled/${m.id}.webp`;
 }
 
 function nazevZdroje(url) {
@@ -690,7 +690,7 @@ function vykresliDetail(m) {
         <a class="tlacitko hlavni" href="${navigaceUrl(m)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 20 4l-7.5 16-1.8-6.7z"/></svg>${esc(t("navigovat"))}</a>
         <button class="tlacitko" type="button" data-akce="na-mape">${esc(t("naMape"))}</button>
       </div>
-      <p class="zdroj">${m.kdysi ? kreditySrovnani(m.kdysi) : `${esc(t("foto"))}: ${kreditFotky(f)}.`} ${esc(t("zdroje"))}: ${zdroje}.</p>
+      <p class="zdroj">${m.kdysi ? kreditySrovnani(m.kdysi) : `${esc(t("foto"))}: ${kreditFotky(f)}.`}${zdroje ? ` ${esc(t("zdroje"))}: ${zdroje}.` : ""}</p>
     </div>
   </article>`;
   if (m.kdysi) zalozSrovnani($("#pohled-detail .srovnani"));
@@ -1045,6 +1045,7 @@ function vykresliInfo() {
     <h2 id="info-nazev" tabindex="-1">${esc(t("oAplikaciNadpis"))}</h2>
     <p>${esc(t("oAplikaciText"))}</p>
     <p>${esc(t("mapovaData"))} ${esc(t("zvukInfo"))}</p>
+    <p>${esc(t("navstevyInfo"))}</p>
     <h3>${esc(t("autoriFotek"))}</h3>
     <ul>${fotky}</ul>
   </div></div>`;

@@ -15,10 +15,7 @@
   },
   "foto": {
    "soubor": "infocentrum",
-   "autor": "Zdenek952",
-   "licence": "CC BY-SA 4.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "zdroj": "https://commons.wikimedia.org/wiki/File:Pam%C4%9Btn%C3%AD_deska_v_okr._Rakovn%C3%ADk.jpg"
+   "autor": "zaslal Jiří Petrbok"
   }
  },
  "kategorie": {
@@ -95,8 +92,8 @@
    },
    "kdysi": {
     "soubor": "husovo-namesti",
-    "w": 1200,
-    "h": 677,
+    "w": 847,
+    "h": 510,
     "obdobi": {
      "cs": "přelom 19. a 20. století",
      "en": "turn of the 19th and 20th century"
@@ -116,7 +113,7 @@
    "lat": 50.10475,
    "lon": 13.72745,
    "vaha": 1,
-   "poradi": 24,
+   "poradi": 27,
    "zastavka": 3,
    "nazev": {
     "cs": "Měšťanský dům čp. 54",
@@ -150,7 +147,7 @@
    "lat": 50.10485,
    "lon": 13.72752,
    "vaha": 1,
-   "poradi": 25,
+   "poradi": 28,
    "zastavka": 3,
    "nazev": {
     "cs": "Měšťanský dům čp. 55",
@@ -172,8 +169,8 @@
    ],
    "kdysi": {
     "soubor": "dum-husovo-55",
-    "w": 1000,
-    "h": 1220,
+    "w": 1167,
+    "h": 1205,
     "obdobi": {
      "cs": "kresba renesanční podoby před přestavbou v 80. letech 19. století",
      "en": "drawing of the Renaissance front before the 1880s rebuilding"
@@ -199,7 +196,7 @@
    "lat": 50.10505,
    "lon": 13.72774,
    "vaha": 1,
-   "poradi": 26,
+   "poradi": 29,
    "zastavka": 3,
    "nazev": {
     "cs": "Měšťanský dům čp. 81",
@@ -233,7 +230,7 @@
    "lat": 50.10538,
    "lon": 13.72802,
    "vaha": 1,
-   "poradi": 27,
+   "poradi": 30,
    "zastavka": 3,
    "nazev": {
     "cs": "Měšťanský dům čp. 83",
@@ -286,8 +283,8 @@
    ],
    "kdysi": {
     "soubor": "dum-frantiska-otty",
-    "w": 1000,
-    "h": 1049,
+    "w": 1067,
+    "h": 1207,
     "obdobi": {
      "cs": "přelom 19. a 20. století, s Ottovým mydlářstvím (odhad)",
      "en": "around 1900, with Otta's soap shop (estimate)"
@@ -299,7 +296,7 @@
      "autor": "Google Street View"
     }
    },
-   "poradi": 14,
+   "poradi": 15,
    "audio": {
     "cs": {
      "soubor": "media/audio/dum-frantiska-otty.mp3",
@@ -337,8 +334,8 @@
    ],
    "kdysi": {
     "soubor": "radnice",
-    "w": 1000,
-    "h": 1979,
+    "w": 1108,
+    "h": 1564,
     "obdobi": {
      "cs": "AI rekonstrukce: radnice na počátku 19. století",
      "en": "AI reconstruction: the town hall in the early 19th century"
@@ -387,8 +384,8 @@
    ],
    "kdysi": {
     "soubor": "mariansky-sloup",
-    "w": 1000,
-    "h": 1660,
+    "w": 1200,
+    "h": 2042,
     "obdobi": {
      "cs": "začátek 20. století (odhad)",
      "en": "early 20th century (estimate)"
@@ -448,7 +445,7 @@
    "kdysi": {
     "soubor": "kostel-sv-bartolomeje",
     "w": 1200,
-    "h": 1709,
+    "h": 1738,
     "obdobi": {
      "cs": "2. polovina 19. století, před novogotickou úpravou (odhad)",
      "en": "second half of the 19th century, before the Neo-Gothic restoration (estimate)"
@@ -491,8 +488,8 @@
    ],
    "kdysi": {
     "soubor": "zvonice",
-    "w": 1220,
-    "h": 1692,
+    "w": 1200,
+    "h": 1600,
     "obdobi": {
      "cs": "počátek 20. století (odhad)",
      "en": "early 20th century (estimate)"
@@ -522,7 +519,7 @@
    "lat": 50.10361,
    "lon": 13.73301,
    "vaha": 2,
-   "poradi": 20,
+   "poradi": 21,
    "zastavka": 4,
    "nazev": {
     "cs": "Pieta z rakovnické mozaiky",
@@ -586,8 +583,8 @@
    },
    "kdysi": {
     "soubor": "prazska-brana",
-    "w": 1000,
-    "h": 1752,
+    "w": 922,
+    "h": 1241,
     "obdobi": {
      "cs": "kolem roku 1900 (odhad)",
      "en": "around 1900 (estimate)"
@@ -642,7 +639,7 @@
    "lat": 50.10435,
    "lon": 13.73321,
    "vaha": 1,
-   "poradi": 16,
+   "poradi": 17,
    "zastavka": 3,
    "nazev": {
     "cs": "Gymnázium Zikmunda Wintra",
@@ -676,7 +673,7 @@
    "lat": 50.10455,
    "lon": 13.73411,
    "vaha": 2,
-   "poradi": 19,
+   "poradi": 20,
    "zastavka": 5,
    "nazev": {
     "cs": "Roubenka Lechnýřovna",
@@ -699,8 +696,8 @@
    ],
    "kdysi": {
     "soubor": "lechnyrovna",
-    "w": 1200,
-    "h": 802,
+    "w": 690,
+    "h": 457,
     "obdobi": {
      "cs": "rok neznámý",
      "en": "year unknown"
@@ -756,6 +753,24 @@
      "soubor": "media/audio/vysoka-brana.mp3",
      "delka": 32
     }
+   },
+   "kdysi": {
+    "soubor": "vysoka-brana",
+    "w": 900,
+    "h": 1368,
+    "obdobi": {
+     "cs": "rok neznámý",
+     "en": "year unknown"
+    },
+    "stary": {
+     "autor": "z archivu Jiřího Petrboka"
+    },
+    "dnes": {
+     "autor": "Milan Zahn",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "zdroj": "https://commons.wikimedia.org/wiki/File:Vysok%C3%A1_br%C3%A1na_01.JPG"
+    }
    }
   },
   {
@@ -789,7 +804,7 @@
    "kdysi": {
     "soubor": "dum-u-samsona",
     "w": 1200,
-    "h": 797,
+    "h": 790,
     "obdobi": {
      "cs": "přelom 19. a 20. století, ještě bez odkrytých sgrafit (odhad)",
      "en": "around 1900, before the sgraffito was uncovered (estimate)"
@@ -835,7 +850,7 @@
    "kdysi": {
     "soubor": "byvale-ghetto",
     "w": 1200,
-    "h": 1138,
+    "h": 778,
     "obdobi": {
      "cs": "počátek 20. století (odhad)",
      "en": "early 20th century (estimate)"
@@ -854,6 +869,47 @@
      "delka": 47
     }
    }
+  },
+  {
+   "id": "ceska-chalupa",
+   "oblast": "mesto",
+   "kat": "pamatky",
+   "lat": 50.10529,
+   "lon": 13.73145,
+   "vaha": 2,
+   "poradi": 13,
+   "zastavka": 3,
+   "nazev": {
+    "cs": "Česká chalupa",
+    "en": "Česká chalupa (Czech Cottage)"
+   },
+   "text": {
+    "cs": "Česká chalupa v ulici U Hluboké studny čp. 133 je původně pozdně gotický dům z konce 15. nebo začátku 16. století, jeden z nejstarších domů ve městě. K chráněnému areálu patří i zbytky sousedního domu čp. 132, který byl zbořen v roce 1957. V jeho ohradní zdi zůstaly zazděné kusy gotických ostění oken a portálů. Dnes je v domě restaurace.",
+    "en": "Česká chalupa at U Hluboké studny 133 was originally a late Gothic house from the late 15th or early 16th century, one of the oldest houses in town. The protected site also includes the remains of the neighbouring house no. 132, pulled down in 1957, whose boundary wall still holds fragments of Gothic window and door frames. Today the house is a restaurant."
+   },
+   "foto": {
+    "soubor": "ceska-chalupa",
+    "autor": "zaslal Jiří Petrbok"
+   },
+   "zdroje": [
+    "https://cs.wikipedia.org/wiki/Seznam_kulturních_památek_v_Rakovníku"
+   ],
+   "kdysi": {
+    "soubor": "ceska-chalupa",
+    "w": 1200,
+    "h": 747,
+    "obdobi": {
+     "cs": "rok neznámý",
+     "en": "year unknown"
+    },
+    "stary": {
+     "autor": "z archivu Jiřího Petrboka"
+    },
+    "dnes": {
+     "autor": "zaslal Jiří Petrbok"
+    }
+   },
+   "adresa": null
   },
   {
    "id": "rabasova-galerie",
@@ -897,7 +953,7 @@
    "lat": 50.0993,
    "lon": 13.7438,
    "vaha": 2,
-   "poradi": 18,
+   "poradi": 19,
    "zastavka": 8,
    "nazev": {
     "cs": "Židovský hřbitov",
@@ -932,7 +988,7 @@
    "lat": 50.10213,
    "lon": 13.73308,
    "vaha": 2,
-   "poradi": 13,
+   "poradi": 14,
    "zastavka": 3,
    "nazev": {
     "cs": "Sokolovna",
@@ -956,7 +1012,7 @@
    "kdysi": {
     "soubor": "sokolovna",
     "w": 1200,
-    "h": 760,
+    "h": 748,
     "obdobi": {
      "cs": "fotografie z roku 1926, dvanáct let po otevření",
      "en": "photograph from 1926, twelve years after the opening"
@@ -989,7 +1045,7 @@
    "lat": 50.10278,
    "lon": 13.7314,
    "vaha": 1,
-   "poradi": 15,
+   "poradi": 16,
    "zastavka": 3,
    "nazev": {
     "cs": "Tylovo divadlo",
@@ -1011,8 +1067,8 @@
    ],
    "kdysi": {
     "soubor": "tylovo-divadlo",
-    "w": 1170,
-    "h": 750,
+    "w": 1200,
+    "h": 755,
     "obdobi": {
      "cs": "první polovina 20. století (odhad)",
      "en": "first half of the 20th century (estimate)"
@@ -1038,7 +1094,7 @@
    "lat": 50.1024,
    "lon": 13.7346,
    "vaha": 2,
-   "poradi": 17,
+   "poradi": 18,
    "zastavka": 8,
    "nazev": {
     "cs": "Čermákovy sady",
@@ -1073,7 +1129,7 @@
    "lat": 50.10704,
    "lon": 13.72462,
    "vaha": 2,
-   "poradi": 22,
+   "poradi": 23,
    "zastavka": 8,
    "nazev": {
     "cs": "Hřbitov s kostelem Nejsvětější Trojice",
@@ -1085,10 +1141,7 @@
    },
    "foto": {
     "soubor": "hrbitov-trojice",
-    "autor": "Barocco",
-    "licence": "CC0",
-    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "zdroj": "https://commons.wikimedia.org/wiki/File:D%C5%99ev%C4%9Bn%C3%A1_zvonice_na_h%C5%99bitov%C4%9B_v_Rakovn%C3%ADku_%28Q104981807%29_01.jpg"
+    "autor": "autor aplikace"
    },
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/",
@@ -1102,13 +1155,55 @@
    }
   },
   {
+   "id": "pomnik-burianu",
+   "oblast": "mesto",
+   "kat": "sakralni",
+   "lat": 50.1076,
+   "lon": 13.724,
+   "vaha": 1,
+   "poradi": 24,
+   "zastavka": 3,
+   "nazev": {
+    "cs": "Pomník bratří Burianů",
+    "en": "Burian Brothers Memorial"
+   },
+   "text": {
+    "cs": "Pomník s nápisem Mistrům pěvcům bratřím Burianům připomíná dva rodáky z Rakovnicka, kteří se proslavili na operních scénách Evropy. Tenor Karel Burian (1870–1924) patřil k předním wagnerovským pěvcům své doby. V Drážďanech roku 1905 jako první zpíval Heroda ve Straussově Salome a v roce 1908 vystoupil jako Parsifal v Bayreuthu. Jeho mladší bratr Emil Burian (1876–1926), rodák z Rakovníka, byl uznávaný barytonista.",
+    "en": "The memorial inscribed To the master singers, the Burian brothers, honours two natives of the Rakovník area who made their name on Europe's opera stages. The tenor Karel Burian (1870–1924) was one of the leading Wagner singers of his day. In Dresden in 1905 he created the role of Herod in Strauss's Salome, and in 1908 he sang Parsifal at Bayreuth. His younger brother Emil Burian (1876–1926), born in Rakovník, was a noted baritone."
+   },
+   "foto": {
+    "soubor": "pomnik-burianu",
+    "autor": "autor aplikace"
+   },
+   "zdroje": [
+    "https://en.wikipedia.org/wiki/Karel_Burian",
+    "https://en.wikipedia.org/wiki/Emil_Burian"
+   ],
+   "kdysi": {
+    "soubor": "pomnik-burianu",
+    "w": 1200,
+    "h": 871,
+    "obdobi": {
+     "cs": "krátce po postavení (odhad)",
+     "en": "shortly after it was built (estimate)"
+    },
+    "stary": {
+     "autor": "z archivu Jiřího Petrboka"
+    },
+    "dnes": {
+     "autor": "autor aplikace"
+    }
+   },
+   "adresa": null
+  },
+  {
    "id": "kostel-sv-jilji",
    "oblast": "mesto",
    "kat": "sakralni",
    "lat": 50.10888,
    "lon": 13.70981,
    "vaha": 2,
-   "poradi": 21,
+   "poradi": 22,
    "zastavka": 5,
    "nazev": {
     "cs": "Kostel sv. Jiljí",
@@ -1132,7 +1227,7 @@
    "kdysi": {
     "soubor": "kostel-sv-jilji",
     "w": 1200,
-    "h": 548,
+    "h": 646,
     "obdobi": {
      "cs": "AI rekonstrukce: bitva u kostela 1. 11. 1620",
      "en": "AI reconstruction: the battle by the church, 1 November 1620"
@@ -1168,8 +1263,8 @@
     "en": "Rakovník brewery"
    },
    "text": {
-    "cs": "Pivo se v Rakovníku vaří od 15. století. Dnešní pivovar vyrábí piva značek Bakalář, Černovar a Pražačka. Rakovnické pivo opěvuje staré latinské rčení: Unus papa Romae, unus portus Anconae, una turris Cremonae, una ceres Raconae. Tedy jeden papež v Římě, jeden přístav v Anconě, jedna věž v Cremoně a jedno pivo v Rakovníku.",
-    "en": "Beer has been brewed in Rakovník since the 15th century. Today's brewery makes the Bakalář, Černovar and Pražačka brands. An old Latin saying praises the local beer: Unus papa Romae, unus portus Anconae, una turris Cremonae, una ceres Raconae. One pope in Rome, one port in Ancona, one tower in Cremona and one beer in Rakovník."
+    "cs": "Pivo se v Rakovníku vaří od 15. století, za počátek se považuje rok 1454, kdy město získalo mílové právo. Dnešní pivovar ale vznikl až v roce 1867. Dnešní pivovar vyrábí piva značek Bakalář, Černovar a Pražačka. Rakovnické pivo opěvuje staré latinské rčení: Unus papa Romae, unus portus Anconae, una turris Cremonae, una ceres Raconae. Tedy jeden papež v Římě, jeden přístav v Anconě, jedna věž v Cremoně a jedno pivo v Rakovníku.",
+    "en": "Beer has been brewed in Rakovník since the 15th century; 1454, when the town gained its brewing privileges, is taken as the start. The present brewery, however, dates only from 1867. Today's brewery makes the Bakalář, Černovar and Pražačka brands. An old Latin saying praises the local beer: Unus papa Romae, unus portus Anconae, una turris Cremonae, una ceres Raconae. One pope in Rome, one port in Ancona, one tower in Cremona and one beer in Rakovník."
    },
    "foto": {
     "soubor": "pivovar-rakovnik",
@@ -1193,7 +1288,7 @@
    "lat": 50.10086,
    "lon": 13.73862,
    "vaha": 1,
-   "poradi": 23,
+   "poradi": 25,
    "zastavka": 3,
    "nazev": {
     "cs": "Lexova vila",
@@ -1220,6 +1315,30 @@
      "delka": 26
     }
    }
+  },
+  {
+   "id": "beranova-vila",
+   "oblast": "mesto",
+   "kat": "pamatky",
+   "lat": 50.0995,
+   "lon": 13.752,
+   "vaha": 1,
+   "poradi": 26,
+   "zastavka": 3,
+   "nazev": {
+    "cs": "Beránkova vila Na Spravedlnosti",
+    "en": "Beránek Villa, Na Spravedlnosti"
+   },
+   "text": {
+    "cs": "Vila čp. 1042 v ulici Na Spravedlnosti, známá jako Beránkova vila, patří podle územního plánu města mezi architektonicky významné stavby Rakovníka. Průčelí zdobí velký figurální reliéf. Návrší Spravedlnost, na kterém vila stojí, nese jméno po někdejším městském popravišti.",
+    "en": "Villa no. 1042 on Na Spravedlnosti street, known as the Beránek Villa, is listed in the town plan among Rakovník's architecturally significant buildings. A large figural relief decorates its front. The Spravedlnost (Justice) hill it stands on is named after the town's former place of execution."
+   },
+   "foto": {
+    "soubor": "beranova-vila",
+    "autor": "zaslal Jiří Petrbok"
+   },
+   "zdroje": [],
+   "adresa": null
   },
   {
    "id": "krivoklat",
