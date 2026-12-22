@@ -2,20 +2,31 @@
  "verze": 1,
  "start": {
   "id": "start",
-  "lat": 50.10417,
-  "lon": 13.7324,
+  "lat": 50.10439,
+  "lon": 13.73261,
   "nazev": {
    "cs": "Informační centrum",
    "en": "Information centre"
   },
-  "adresa": "Husovo náměstí 167, vchod ze Žižkova náměstí",
+  "adresa": "Husovo náměstí 114",
   "text": {
-   "cs": "Trasy začínají u Městského informačního centra na Husově náměstí 167, vchod je ze Žižkova náměstí. Otevřeno je ve všední dny od 9 do 17 hodin. O víkendu poradí pobočka v roubence Lechnýřovna, která má otevřeno každý den od 10 do 12 a od 13 do 17 hodin.",
-   "en": "Routes start at the Town Information Centre, Husovo náměstí 167, entered from Žižkovo náměstí. It is open on weekdays from 9 am to 5 pm. At weekends, ask at its branch in the Lechnýřovna log house, open daily from 10 am to noon and from 1 pm to 5 pm."
+   "cs": "Trasy začínají u Městského informačního centra na Husově náměstí 114. Otevřeno je ve všední dny od 9 do 17 hodin. O víkendu poradí pobočka v roubence Lechnýřovna, která má otevřeno každý den od 10 do 12 a od 13 do 17 hodin.",
+   "en": "Routes start at the Town Information Centre, Husovo náměstí 114. It is open on weekdays from 9 am to 5 pm. At weekends, ask at its branch in the Lechnýřovna log house, open daily from 10 am to noon and from 1 pm to 5 pm."
   },
-  "foto": {
-   "soubor": "infocentrum",
-   "autor": "zaslal Jiří Petrbok"
+  "kdysi": {
+   "soubor": "infocentrum-1",
+   "w": 1107,
+   "h": 1058,
+   "obdobi": {
+    "cs": "před stavbou nového infocentra",
+    "en": "before the new information centre was built"
+   },
+   "stary": {
+    "autor": "Google Street View"
+   },
+   "dnes": {
+    "autor": "zaslal Daniel Jakubský"
+   }
   }
  },
  "kategorie": {
@@ -895,8 +906,8 @@
     "https://cs.wikipedia.org/wiki/Seznam_kulturních_památek_v_Rakovníku"
    ],
    "kdysi": {
-    "soubor": "ceska-chalupa-5",
-    "w": 1024,
+    "soubor": "ceska-chalupa-6",
+    "w": 820,
     "h": 733,
     "obdobi": {
      "cs": "rok neznámý",
@@ -909,7 +920,13 @@
      "autor": "zaslal Jiří Petrbok"
     }
    },
-   "adresa": null
+   "adresa": null,
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/ceska-chalupa.mp3",
+     "delka": 31
+    }
+   }
   },
   {
    "id": "rabasova-galerie",
@@ -1010,9 +1027,9 @@
     "https://cs.wikipedia.org/wiki/Sokolovna_v_Rakovníku"
    ],
    "kdysi": {
-    "soubor": "sokolovna-5",
+    "soubor": "sokolovna-6",
     "w": 1200,
-    "h": 697,
+    "h": 659,
     "obdobi": {
      "cs": "fotografie z roku 1926, dvanáct let po otevření",
      "en": "photograph from 1926, twelve years after the opening"
@@ -1209,7 +1226,13 @@
      "autor": "Daniel Jakubský"
     }
    },
-   "adresa": null
+   "adresa": null,
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/pomnik-burianu.mp3",
+     "delka": 39
+    }
+   }
   },
   {
    "id": "kostel-sv-jilji",
@@ -1368,7 +1391,13 @@
     "autor": "zaslal Jiří Petrbok"
    },
    "zdroje": [],
-   "adresa": null
+   "adresa": null,
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/beranova-vila.mp3",
+     "delka": 22
+    }
+   }
   },
   {
    "id": "krivoklat",

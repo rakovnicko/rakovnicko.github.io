@@ -232,6 +232,7 @@ html[data-panel="cely"] .mapa-tl, html[data-panel="cely"] .maplibregl-ctrl-top-r
 .mesto-foto { display: block; width: 100%; height: auto; border-radius: 16px; background: var(--papir); }
 .mesto-nazev { margin: 18px 2px 8px; font: 600 32px/1.1 var(--serif); letter-spacing: -0.02em; }
 .mesto-uvod { margin: 0 2px; font: 18px/1.55 var(--serif); }
+.mesto-zvuk { margin: 16px 0 2px; }
 .mesto-udaje { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; margin: 18px 0 4px; border-radius: 14px; overflow: hidden; background: var(--linka); border: 1px solid var(--linka); }
 .mesto-udaje div { background: var(--papir); padding: 10px 13px 11px; }
 .mesto-udaje dt { font-size: 13px; color: var(--inkoust-2); }

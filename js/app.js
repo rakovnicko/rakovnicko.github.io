@@ -422,7 +422,9 @@ function zalozOvladani() {
   $("#karta-rakovnik").addEventListener("click", (e) => {
     const b = e.target.closest("[data-zalozka], [data-id]");
     if (!b) return;
-    if (b.dataset.zalozka) {
+    if (b.dataset.akce === "prehrat") {
+      prehraj(b.dataset.id);
+    } else if (b.dataset.zalozka) {
       prepniZalozku(b.dataset.zalozka);
       $(`#tab-${b.dataset.zalozka}`).focus();
     } else {
@@ -564,6 +566,7 @@ function vykresliRakovnik() {
     <img class="mesto-foto" src="media/foto/${f.soubor}.webp" alt="${esc(z(f.alt))}" width="${f.w}" height="${f.h}" decoding="async">
     <h2 class="mesto-nazev">${esc(z(r.nazev))}</h2>
     <p class="mesto-uvod">${textSOdkazy(z(r.uvod))}</p>
+    ${r.audio ? `<div class="mesto-zvuk">${prehravacHtml({ id: "rakovnik", audio: r.audio })}</div>` : ""}
     <dl class="mesto-udaje">${r.udaje.map((u) => `<div><dt>${esc(z(u.nazev))}</dt><dd>${esc(z(u.hodnota))}</dd></div>`).join("")}</dl>
     ${r.oddily.map((o) => `<h3 class="mesto-nadpis">${esc(z(o.nadpis))}</h3><p class="mesto-text">${textSOdkazy(z(o.text))}</p>`).join("")}
     <div class="detail-akce">
@@ -571,6 +574,7 @@ function vykresliRakovnik() {
       <button class="tlacitko" type="button" data-zalozka="okruhy">${esc(t("vybratOkruh"))}</button>
     </div>
     <p class="zdroj">${esc(t("foto"))}: ${kreditFotky(f)}. ${esc(t("zdroje"))}: ${zdroje}.</p>`;
+  aktualizujPrehravac();
 }
 
 // ---------- seznam míst ----------
@@ -703,13 +707,14 @@ function prehravacHtml(m) {
 
 function vykresliStart(m) {
   const f = m.foto;
+  const obrazek = m.kdysi || f;
   $("#pohled-detail").innerHTML = `<article class="posuvnik" aria-labelledby="detail-nazev">
-    ${f ? `<div class="detail-foto">
+    ${m.kdysi ? srovnaniHtml(m) : f ? `<div class="detail-foto">
       <img src="media/foto/${f.soubor}.webp" alt="${esc(z(m.nazev))}" decoding="async">
       ${zpetHtml()}
     </div>` : ""}
     <div class="detail-telo">
-      ${f ? "" : `<button class="tlacitko maly" type="button" data-akce="zpet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg>${esc(t("zpet"))}</button>`}
+      ${obrazek ? "" : `<button class="tlacitko maly" type="button" data-akce="zpet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg>${esc(t("zpet"))}</button>`}
       <h2 id="detail-nazev" tabindex="-1">${esc(z(m.nazev))}</h2>
       <ul class="stitky"><li class="stitek">${esc(m.adresa)}</li></ul>
       <p class="detail-text">${esc(z(m.text))}</p>
@@ -717,9 +722,10 @@ function vykresliStart(m) {
         <a class="tlacitko hlavni" href="${navigaceUrl(m)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 20 4l-7.5 16-1.8-6.7z"/></svg>${esc(t("navigovat"))}</a>
         <button class="tlacitko" type="button" data-akce="na-mape">${esc(t("naMape"))}</button>
       </div>
-      ${f ? `<p class="zdroj">${esc(t("foto"))}: ${kreditFotky(f)}.</p>` : ""}
+      ${m.kdysi ? `<p class="zdroj">${kreditySrovnani(m.kdysi)}</p>` : f ? `<p class="zdroj">${esc(t("foto"))}: ${kreditFotky(f)}.</p>` : ""}
     </div>
   </article>`;
+  if (m.kdysi) zalozSrovnani($("#pohled-detail .srovnani"));
 }
 
 function vykresliDetail(m) {
@@ -884,7 +890,7 @@ function zavriPohled() {
 // ---------- zvuk ----------
 
 function prehraj(id) {
-  const m = stav.podleId.get(id);
+  const m = id === "rakovnik" ? stav.rakovnik : stav.podleId.get(id);
   const soubor = m?.audio?.cs?.soubor;
   if (!soubor) return;
   if (audio.dataset.id !== id) {
