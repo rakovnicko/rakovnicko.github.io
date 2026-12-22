@@ -1141,7 +1141,7 @@
    },
    "foto": {
     "soubor": "hrbitov-trojice",
-    "autor": "autor aplikace"
+    "autor": "Daniel Jakubský"
    },
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/",
@@ -1173,7 +1173,7 @@
    },
    "foto": {
     "soubor": "pomnik-burianu",
-    "autor": "autor aplikace"
+    "autor": "Daniel Jakubský"
    },
    "zdroje": [
     "https://en.wikipedia.org/wiki/Karel_Burian",
@@ -1191,7 +1191,7 @@
      "autor": "z archivu Jiřího Petrboka"
     },
     "dnes": {
-     "autor": "autor aplikace"
+     "autor": "Daniel Jakubský"
     }
    },
    "adresa": null
