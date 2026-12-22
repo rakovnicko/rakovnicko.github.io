@@ -228,6 +228,20 @@ html[data-panel="cely"] .mapa-tl, html[data-panel="cely"] .maplibregl-ctrl-top-r
 .polozka-vzdal { align-self: start; padding-top: 3px; font-size: 13px; color: var(--inkoust-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .prazdno { color: var(--inkoust-2); padding: 18px 0; }
 
+/* Záložka Rakovník */
+.mesto-foto { display: block; width: 100%; height: auto; border-radius: 16px; background: var(--papir); }
+.mesto-nazev { margin: 18px 2px 8px; font: 600 32px/1.1 var(--serif); letter-spacing: -0.02em; }
+.mesto-uvod { margin: 0 2px; font: 18px/1.55 var(--serif); }
+.mesto-udaje { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; margin: 18px 0 4px; border-radius: 14px; overflow: hidden; background: var(--linka); border: 1px solid var(--linka); }
+.mesto-udaje div { background: var(--papir); padding: 10px 13px 11px; }
+.mesto-udaje dt { font-size: 13px; color: var(--inkoust-2); }
+.mesto-udaje dd { margin: 2px 0 0; font: 600 17px/1.25 var(--serif); }
+.mesto-nadpis { margin: 24px 2px 6px; font: 600 20px/1.25 var(--serif); letter-spacing: -0.01em; text-wrap: balance; }
+.mesto-text { margin: 0 2px; font: 17px/1.62 var(--serif); color: #1d2534; }
+.odkaz-misto { display: inline; padding: 0; border: 0; background: none; cursor: pointer; font: inherit; color: var(--kobalt); text-decoration: underline; text-decoration-color: rgb(37 70 168 / 0.35); text-underline-offset: 3px; }
+.odkaz-misto:hover { text-decoration-color: currentColor; }
+#karta-rakovnik .detail-akce { margin-top: 24px; }
+
 /* Detail místa */
 .posuvnik { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding-bottom: calc(28px + var(--dolni)); }
 .detail-foto { position: relative; margin: 2px 12px 0; border-radius: 16px; overflow: hidden; background: var(--papir); }

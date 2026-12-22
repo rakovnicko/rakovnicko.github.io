@@ -1,0 +1,71 @@
+{
+ "nazev": { "cs": "Rakovník", "en": "Rakovník" },
+ "foto": {
+  "soubor": "rakovnik",
+  "w": 1400,
+  "h": 1100,
+  "alt": {
+   "cs": "Husovo náměstí v Rakovníku s oranžovou věží radnice a záhony červených květin",
+   "en": "Husovo náměstí in Rakovník with the orange town hall tower and beds of red flowers"
+  },
+  "autor": "SchiDD",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovnik-Ring-1.jpg"
+ },
+ "uvod": {
+  "cs": "Královské město Rakovník leží na okraji křivoklátských lesů. Místní infocentrum ho představuje jako město gotiky, mýdla, keramiky a Nezbedného bakaláře. Stopy všeho z toho najdete v centru, které se dá pohodlně projít pěšky.",
+  "en": "The royal town of Rakovník lies on the edge of the Křivoklát forests. The local information centre calls it the town of Gothic architecture, soap, ceramics and the Mischievous Bachelor. You can find traces of them all in the centre, which is easy to explore on foot."
+ },
+ "udaje": [
+  { "nazev": { "cs": "Obyvatel", "en": "Population" }, "hodnota": { "cs": "téměř 16 000", "en": "almost 16,000" } },
+  { "nazev": { "cs": "Od Prahy", "en": "From Prague" }, "hodnota": { "cs": "56 km na západ", "en": "56 km west" } },
+  { "nazev": { "cs": "Královské město", "en": "Royal town" }, "hodnota": { "cs": "od roku 1588", "en": "since 1588" } },
+  { "nazev": { "cs": "Nadmořská výška", "en": "Elevation" }, "hodnota": { "cs": "315 až 387 m", "en": "315 to 387 m" } }
+ ],
+ "oddily": [
+  {
+   "nadpis": { "cs": "Z trhové osady královským městem", "en": "From market village to royal town" },
+   "text": {
+    "cs": "Poprvé se Rakovník připomíná v roce 1252 jako sídlo soudu. Na město ho v roce 1286 povýšil král Václav II. a zhruba z té doby pochází i [[husovo-namesti|náměstí]], dlouhé skoro 400 metrů. Rakovník tehdy patřil ke královskému hradu [[krivoklat|Křivoklát]]. Závislost skončila až 27. července 1588, kdy ho císař Rudolf II. povýšil na královské město.",
+    "en": "Rakovník is first mentioned in 1252 as the seat of a court. King Wenceslas II made it a town in 1286, and its [[husovo-namesti|main square]], almost 400 metres long, dates from around that time. Rakovník then belonged to the royal castle of [[krivoklat|Křivoklát]]. That ended only on 27 July 1588, when Emperor Rudolf II raised it to a royal town."
+   }
+  },
+  {
+   "nadpis": { "cs": "Proč má město ve znaku raka", "en": "Why there is a crayfish in the coat of arms" },
+   "text": {
+    "cs": "Pověst vypráví o mlýně, ve kterém matka za hladomoru uvařila dětem raky. Do té doby je lidé měli za jedovaté. Kolem mlýna pak prý vyrostlo město. Skutečnost je nejspíš prostší: slovo asi označovalo porost v mokřinách, přešlo na potok a z potoka na město. Rak se přesto dostal do městského znaku a později i na mýdlo.",
+    "en": "Legend tells of a mill where a mother cooked crayfish for her children during a famine. Until then, people had thought they were poisonous. The town is said to have grown up around the mill. The truth is probably simpler: the word seems to have described plants growing in the wetlands, passed to the stream and from the stream to the town. The crayfish still made it into the coat of arms, and later onto a bar of soap."
+   }
+  },
+  {
+   "nadpis": { "cs": "Pivo, brány a válka", "en": "Beer, gates and war" },
+   "text": {
+    "cs": "V 16. století město zbohatlo. Dařilo se tu chmelu a rakovnické [[pivovar-rakovnik|pivo]] se vozilo na královský dvůr i do zahraničí. Tehdy vyrostly kamenné hradby se čtyřmi branami. [[prazska-brana|Pražská]] a [[vysoka-brana|Vysoká]] stojí dodnes. V roce 1620 se u Rakovníka střetla stavovská armáda s císařskou, krátce před bitvou na Bílé hoře. Pak přišlo drancování, mor i povodeň a koncem 17. století bylo město téměř vylidněné.",
+    "en": "The town grew rich in the 16th century. Hops did well here, and Rakovník [[pivovar-rakovnik|beer]] was carried to the royal court and abroad. This is when the stone walls went up, with four gates. The [[prazska-brana|Prague Gate]] and the [[vysoka-brana|High Gate]] still stand. In 1620 the armies of the Bohemian Estates and the Emperor clashed near Rakovník, shortly before the Battle of White Mountain. Looting, plague and flood followed, and by the end of the 17th century the town was almost deserted."
+   }
+  },
+  {
+   "nadpis": { "cs": "Mýdlo s rakem a obklady RAKO", "en": "Crayfish soap and RAKO tiles" },
+   "text": {
+    "cs": "Nový rozvoj přineslo 19. století. V roce 1833 se otevřela nejstarší reálka v Čechách, dnešní [[gymnazium|gymnázium]]. Mydlář [[dum-frantiska-otty|František Otta]] začínal v roce 1875 v pronajaté dílně na náměstí. Z jeho firmy je dnešní Rakona, kde se v roce 1960 začal vyrábět Jar. Od roku 1883 se ve městě vyráběla také keramika, ze které vzešla značka RAKO. Její obklady uvidíte přímo na domech na náměstí a řezanou mozaiku s [[pieta|Pietou]] na kostele sv. Bartoloměje.",
+    "en": "The 19th century brought new growth. The oldest Realschule in Bohemia, today's [[gymnazium|grammar school]], opened in 1833. The soap maker [[dum-frantiska-otty|František Otta]] started out in 1875 in a rented workshop on the square. His firm became today's Rakona, where production of Jar, the well-known Czech washing-up liquid, began in 1960. Ceramics were made in the town from 1883, and the RAKO brand grew out of them. You can see its tiles on houses in the square, and a cut mosaic of the [[pieta|Pietà]] on the Church of St Bartholomew."
+   }
+  },
+  {
+   "nadpis": { "cs": "Město Nezbedného bakaláře", "en": "The Mischievous Bachelor's town" },
+   "text": {
+    "cs": "V letech 1874 až 1884 tu učil historik a spisovatel Zikmund Winter. Náměty hledal v městském archivu a do Rakovníka zasadil i povídku Nezbedný bakalář, kterou v roce 1946 zfilmoval Otakar Vávra. Bakalář se jmenuje také zdejší pivo.",
+    "en": "The historian and writer Zikmund Winter taught here from 1874 to 1884. He looked for subjects in the town archive and set his story Nezbedný bakalář (The Mischievous Bachelor) in Rakovník. Otakar Vávra made it into a film in 1946. The local beer is called Bakalář too."
+   }
+  }
+ ],
+ "zdroje": [
+  "https://www.mesto-rakovnik.cz/mesto-1/zakladni-informace/",
+  "https://www.mesto-rakovnik.cz/mesto-1/historie-mesta/",
+  "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/historie/",
+  "https://www.muzeumtgm.cz/en/museum-of-tgm-in-rakovnik/zikmund-winter",
+  "https://rako.cz/en/about-us/profile/rako-history",
+  "https://cc.cz/prave-tady-vznikl-jar-nazev-tehdy-vymyslela-jedna-ze-zamestnankyn-ceska-rakona-ted-slavi-150-let/"
+ ]
+}

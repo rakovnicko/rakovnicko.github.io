@@ -60,9 +60,12 @@
 
       <div class="pohled" id="pohled-hlavni">
         <div class="zalozky" role="tablist" aria-label="Části průvodce">
+          <button role="tab" id="tab-rakovnik" aria-controls="karta-rakovnik" aria-selected="false" tabindex="-1" data-t="rakovnik">Rakovník</button>
           <button role="tab" id="tab-mista" aria-controls="karta-mista" aria-selected="true" data-t="mista">Místa</button>
           <button role="tab" id="tab-okruhy" aria-controls="karta-okruhy" aria-selected="false" tabindex="-1" data-t="okruhy">Okruhy</button>
         </div>
+
+        <div class="karta" id="karta-rakovnik" role="tabpanel" aria-labelledby="tab-rakovnik" hidden></div>
 
         <div class="karta" id="karta-mista" role="tabpanel" aria-labelledby="tab-mista">
           <div class="oblasti" role="radiogroup" aria-label="Oblast">

@@ -13,6 +13,7 @@ const HRANICE = [[13.15, 49.8], [14.35, 50.45]];
 const stav = {
   data: null,
   mista: [],
+  rakovnik: null,
   podleId: new Map(),
   trasy: {},
   oblast: "mesto",
@@ -49,11 +50,12 @@ async function spust() {
   prelozStranku();
   oznacJazyk();
 
-  const [mista, pesky, kolo] = await Promise.all(
-    ["data/mista.json", "data/trasy-pesky.json", "data/trasy-kolo.json"].map((u) => fetch(u).then((r) => r.json()))
+  const [mista, pesky, kolo, rakovnik] = await Promise.all(
+    ["data/mista.json", "data/trasy-pesky.json", "data/trasy-kolo.json", "data/rakovnik.json"].map((u) => fetch(u).then((r) => r.json()))
   );
   stav.data = mista;
   stav.mista = mista.mista;
+  stav.rakovnik = rakovnik;
   stav.mista.forEach((m) => stav.podleId.set(m.id, m));
   stav.podleId.set("start", { ...mista.start, oblast: "mesto" });
   stav.trasy = { pesky, kolo };
@@ -68,6 +70,7 @@ async function spust() {
   zalozMapu();
   zalozPanel();
   zalozOvladani();
+  vykresliRakovnik();
   vykresliOblasti();
   vykresliFiltry();
   vykresliSeznam();
@@ -406,13 +409,26 @@ function zalozOvladani() {
 
   const zalozky = $$('[role="tab"]');
   zalozky.forEach((tab) => {
-    tab.addEventListener("click", () => prepniZalozku(tab.id === "tab-okruhy" ? "okruhy" : "mista"));
+    tab.addEventListener("click", () => prepniZalozku(tab.id.slice("tab-".length)));
     tab.addEventListener("keydown", (e) => {
       if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
-      const dalsi = zalozky[(zalozky.indexOf(tab) + 1) % zalozky.length];
+      const krok = e.key === "ArrowRight" ? 1 : -1;
+      const dalsi = zalozky[(zalozky.indexOf(tab) + krok + zalozky.length) % zalozky.length];
       dalsi.focus();
       dalsi.click();
     });
+  });
+
+  $("#karta-rakovnik").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-zalozka], [data-id]");
+    if (!b) return;
+    if (b.dataset.zalozka) {
+      prepniZalozku(b.dataset.zalozka);
+      $(`#tab-${b.dataset.zalozka}`).focus();
+    } else {
+      posunRakovnik = $("#karta-rakovnik").scrollTop;
+      otevriMisto(b.dataset.id);
+    }
   });
 
   $$(".oblasti [data-oblast]").forEach((b) => b.addEventListener("click", () => zvolOblast(b.dataset.oblast)));
@@ -491,13 +507,19 @@ function obsluhaAkci(e) {
 }
 
 function prepniZalozku(nazev) {
+  const predtim = stav.zalozka;
   stav.zalozka = nazev;
-  $("#tab-mista").setAttribute("aria-selected", nazev === "mista");
-  $("#tab-okruhy").setAttribute("aria-selected", nazev === "okruhy");
-  $("#tab-mista").tabIndex = nazev === "mista" ? 0 : -1;
-  $("#tab-okruhy").tabIndex = nazev === "okruhy" ? 0 : -1;
-  $("#karta-mista").hidden = nazev !== "mista";
-  $("#karta-okruhy").hidden = nazev !== "okruhy";
+  for (const id of ["rakovnik", "mista", "okruhy"]) {
+    const vybrana = id === nazev;
+    $(`#tab-${id}`).setAttribute("aria-selected", vybrana);
+    $(`#tab-${id}`).tabIndex = vybrana ? 0 : -1;
+    $(`#karta-${id}`).hidden = !vybrana;
+  }
+  // Rakovník je na čtení, proto se panel na mobilu vytáhne nahoru. Seznam a okruhy potřebují vidět mapu.
+  if (!POCITAC.matches && nazev !== predtim) {
+    if (nazev === "rakovnik") nastavPanel("cely");
+    else if (predtim === "rakovnik" && panel.dataset.poloha === "cely") nastavPanel("pul");
+  }
   if (nazev === "okruhy") {
     if (!stav.okruh) spocitejOkruh();
     else ukazTrasuNaMape();
@@ -519,6 +541,36 @@ function zvolOblast(oblast) {
   } else {
     prizpusobMape(stav.mista.filter((m) => m.oblast === "okoli").map((m) => [m.lon, m.lat]), { maxZoom: 11 });
   }
+}
+
+// ---------- o Rakovníku ----------
+
+let posunRakovnik = 0;
+
+// Odkaz na místo se v textu píše [[id|text]].
+function textSOdkazy(text) {
+  // V češtině nenechá na konci řádku jednopísmenné předložky a spojky, den bez měsíce ani „sv.“.
+  const pevne = aktualniJazyk() === "cs" ? text.replace(/(^|\s)([kosuvzai]|\d+\.|sv\.) /gi, "$1$2\u00a0") : text;
+  return esc(pevne).replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g, (_, id, popis) =>
+    stav.podleId.has(id) ? `<button class="odkaz-misto" type="button" data-id="${id}">${popis}</button>` : popis);
+}
+
+function vykresliRakovnik() {
+  const r = stav.rakovnik;
+  const f = r.foto;
+  const zdroje = [...new Map(r.zdroje.map((u) => [nazevZdroje(u), u]))]
+    .map(([nazev, u]) => `<a href="${u}" target="_blank" rel="noopener">${esc(nazev)}</a>`).join(", ");
+  $("#karta-rakovnik").innerHTML = `
+    <img class="mesto-foto" src="media/foto/${f.soubor}.webp" alt="${esc(z(f.alt))}" width="${f.w}" height="${f.h}" decoding="async">
+    <h2 class="mesto-nazev">${esc(z(r.nazev))}</h2>
+    <p class="mesto-uvod">${textSOdkazy(z(r.uvod))}</p>
+    <dl class="mesto-udaje">${r.udaje.map((u) => `<div><dt>${esc(z(u.nazev))}</dt><dd>${esc(z(u.hodnota))}</dd></div>`).join("")}</dl>
+    ${r.oddily.map((o) => `<h3 class="mesto-nadpis">${esc(z(o.nadpis))}</h3><p class="mesto-text">${textSOdkazy(z(o.text))}</p>`).join("")}
+    <div class="detail-akce">
+      <button class="tlacitko hlavni" type="button" data-zalozka="mista">${esc(t("prohlednoutMista"))}</button>
+      <button class="tlacitko" type="button" data-zalozka="okruhy">${esc(t("vybratOkruh"))}</button>
+    </div>
+    <p class="zdroj">${esc(t("foto"))}: ${kreditFotky(f)}. ${esc(t("zdroje"))}: ${zdroje}.</p>`;
 }
 
 // ---------- seznam míst ----------
@@ -631,6 +683,8 @@ function nahledMista(m) {
 function nazevZdroje(url) {
   const host = new URL(url).hostname;
   if (host.includes("infocentrum-rakovnik")) return "Infocentrum Rakovník";
+  if (host.includes("mesto-rakovnik")) return aktualniJazyk() === "cs" ? "Město Rakovník" : "Town of Rakovník";
+  if (host.includes("muzeumtgm")) return aktualniJazyk() === "cs" ? "Muzeum T. G. M." : "T. G. M. Museum";
   if (host.includes("pamatkovykatalog")) return aktualniJazyk() === "cs" ? "Památkový katalog NPÚ" : "NPÚ heritage catalogue";
   if (host.includes("wikipedia")) return aktualniJazyk() === "cs" ? "Wikipedie" : "Wikipedia";
   return host.replace(/^www\./, "");
@@ -805,10 +859,10 @@ function zalozSrovnani(sr) {
   nastav(50);
 }
 
-// Zpět vede vždy na seznam míst (z průvodce okruhem zpět do průvodce), ne na předchozí místo.
+// Zpět vede na seznam míst (z průvodce okruhem zpět do průvodce, z textu o Rakovníku zpět k textu), ne na předchozí místo.
 function zpet() {
   zavriPohled();
-  if (stav.pohled === "hlavni" && stav.zalozka !== "mista") prepniZalozku("mista");
+  if (stav.pohled === "hlavni" && stav.zalozka === "okruhy") prepniZalozku("mista");
 }
 
 function zavriPohled() {
@@ -818,6 +872,10 @@ function zavriPohled() {
     vykresliPruvodce({ letet: false });
   } else {
     ukazPohled("hlavni");
+    if (stav.zalozka === "rakovnik") {
+      if (!POCITAC.matches) nastavPanel("cely");
+      $("#karta-rakovnik").scrollTop = posunRakovnik;
+    }
   }
   aktualizujZnacky();
   if (location.hash) history.replaceState(null, "", location.pathname + location.search);
@@ -1109,6 +1167,7 @@ function zmenJazyk(j) {
   nastavPanel(panel.dataset.poloha);
   nastavJmenoZnacky(znackaStart.tl, t("infocentrum"));
   for (const [id, zn] of znacky) nastavJmenoZnacky(zn.tl, z(stav.podleId.get(id).nazev));
+  vykresliRakovnik();
   vykresliOblasti();
   vykresliFiltry();
   vykresliSeznam();
