@@ -1,6 +1,6 @@
 {
  "nazev": { "cs": "Rakovník", "en": "Rakovník" },
- "audio": { "cs": { "soubor": "media/audio/rakovnik.mp3", "delka": 174 } },
+ "audio": { "cs": { "soubor": "media/audio/rakovnik.mp3", "delka": 173 } },
  "foto": {
   "soubor": "rakovnik",
   "w": 1400,

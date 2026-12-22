@@ -274,15 +274,34 @@ html[data-panel="cely"] .mapa-tl, html[data-panel="cely"] .maplibregl-ctrl-top-r
 
 .prehravac {
   display: grid; grid-template-columns: 42px 1fr; align-items: center; gap: 12px;
-  width: 100%; border: 0; cursor: pointer; text-align: left;
+  cursor: pointer; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent;
   background: var(--inkoust); color: var(--bila); border-radius: 15px; padding: 9px 14px 9px 9px;
 }
-.prehravac .kolo { width: 42px; height: 42px; border-radius: 50%; background: var(--bila); color: var(--inkoust); display: grid; place-items: center; }
+.prehravac .kolo { width: 42px; height: 42px; border: 0; padding: 0; border-radius: 50%; background: var(--bila); color: var(--inkoust); display: grid; place-items: center; cursor: pointer; }
 .prehravac .kolo svg { width: 18px; height: 18px; fill: currentColor; }
+.prehravac :focus-visible { outline-color: var(--bila); }
+.prehravac-telo { min-width: 0; }
 .prehravac-popis { display: flex; justify-content: space-between; gap: 10px; font-weight: 600; }
 .prehravac-cas { font-weight: 500; opacity: 0.75; font-variant-numeric: tabular-nums; }
-.prehravac-prubeh { display: block; height: 4px; border-radius: 2px; background: rgb(255 255 255 / 0.22); margin-top: 7px; overflow: hidden; }
-.prehravac-prubeh i { display: block; height: 100%; width: var(--p, 0%); background: var(--bila); border-radius: 2px; }
+/* Lišta posuvníku je vyšší než čára, aby se dala chytit prstem. Svislý pohyb prstu dál posouvá stránku. */
+.prehravac-posun { display: flex; align-items: center; height: 26px; margin: -3px 0 -9px; touch-action: pan-y; cursor: pointer; }
+.prehravac-posuvnik {
+  -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 14px; margin: 0; padding: 0;
+  background: transparent; pointer-events: none; --pruh: rgb(255 255 255 / 0.25);
+}
+.prehravac-posuvnik::-webkit-slider-runnable-track {
+  height: 4px; border-radius: 2px;
+  background: linear-gradient(to right, var(--bila) calc(7px + (100% - 14px) * var(--f, 0)), var(--pruh) 0);
+}
+.prehravac-posuvnik::-webkit-slider-thumb {
+  -webkit-appearance: none; appearance: none; width: 14px; height: 14px; margin-top: -5px;
+  border: 0; border-radius: 50%; background: var(--bila); transition: transform 0.12s;
+}
+.prehravac-posuvnik::-moz-range-track { height: 4px; border-radius: 2px; background: var(--pruh); }
+.prehravac-posuvnik::-moz-range-progress { height: 4px; border-radius: 2px; background: var(--bila); }
+.prehravac-posuvnik::-moz-range-thumb { width: 14px; height: 14px; border: 0; border-radius: 50%; background: var(--bila); transition: transform 0.12s; }
+.prehravac.tazeni .prehravac-posuvnik::-webkit-slider-thumb { transform: scale(1.3); }
+.prehravac.tazeni .prehravac-posuvnik::-moz-range-thumb { transform: scale(1.3); }
 .poznamka { font-size: 13px; color: var(--inkoust-2); margin: 7px 2px 0; }
 
 .detail-text { font: 17px/1.62 var(--serif); color: #1d2534; margin: 16px 0 18px; hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 8 4 3; }

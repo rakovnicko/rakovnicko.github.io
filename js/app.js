@@ -420,8 +420,8 @@ function zalozOvladani() {
   });
 
   $("#karta-rakovnik").addEventListener("click", (e) => {
-    const b = e.target.closest("[data-zalozka], [data-id]");
-    if (!b) return;
+    const b = e.target.closest("[data-akce], [data-zalozka], [data-id]");
+    if (!b || b.dataset.akce === "posun") return;
     if (b.dataset.akce === "prehrat") {
       prehraj(b.dataset.id);
     } else if (b.dataset.zalozka) {
@@ -481,6 +481,12 @@ function zalozOvladani() {
   audio.addEventListener("play", aktualizujPrehravac);
   audio.addEventListener("pause", aktualizujPrehravac);
   audio.addEventListener("ended", () => { audio.currentTime = 0; aktualizujPrehravac(); });
+  audio.addEventListener("loadedmetadata", () => {
+    if (cekajiciPosun?.id === audio.dataset.id) audio.currentTime = cekajiciPosun.cas;
+    cekajiciPosun = null;
+    aktualizujPrehravac();
+  });
+  zalozPosuvniky();
 
   addEventListener("keydown", (e) => {
     if (e.key === "Escape" && (stav.pohled === "detail" || stav.pohled === "info")) zpet();
@@ -698,11 +704,14 @@ function prehravacHtml(m) {
   const a = m.audio?.cs;
   if (!a) return "";
   const popis = aktualniJazyk() === "cs" ? t("poslechnout") : t("poslechnoutCesky");
-  return `<button class="prehravac" type="button" data-akce="prehrat" data-id="${m.id}" aria-pressed="false">
-      <span class="kolo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6L19 12z"/></svg></span>
-      <span><span class="prehravac-popis"><span>${esc(popis)}</span><span class="prehravac-cas" data-delka="${a.delka}">${stopaz(a.delka)}</span></span>
-      <span class="prehravac-prubeh"><i></i></span></span>
-    </button>${aktualniJazyk() === "cs" ? "" : `<p class="poznamka">${esc(t("zvukJenCesky"))}</p>`}`;
+  // Celý pruh spouští a zastavuje přehrávání, posuvník pod popisem přetáčí.
+  return `<div class="prehravac" data-akce="prehrat" data-id="${m.id}">
+      <button class="kolo" type="button" data-akce="prehrat" data-id="${m.id}" aria-pressed="false" aria-label="${esc(popis)}">${IKONA_PREHRAT}</button>
+      <div class="prehravac-telo">
+        <div class="prehravac-popis"><span>${esc(popis)}</span><span class="prehravac-cas" data-delka="${a.delka}">${stopaz(a.delka)}</span></div>
+        <div class="prehravac-posun" data-akce="posun"><input class="prehravac-posuvnik" type="range" min="0" max="${a.delka}" step="1" value="0" aria-label="${esc(t("posunNahravky"))}" aria-valuetext="${esc(t("polohaNahravky", stopaz(0), stopaz(a.delka)))}"></div>
+      </div>
+    </div>${aktualniJazyk() === "cs" ? "" : `<p class="poznamka">${esc(t("zvukJenCesky"))}</p>`}`;
 }
 
 function vykresliStart(m) {
@@ -891,33 +900,117 @@ function zavriPohled() {
 
 // ---------- zvuk ----------
 
-function prehraj(id) {
+const IKONA_PREHRAT = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6L19 12z"/></svg>';
+const IKONA_PAUZA = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.6v14H7zm6.4 0H17v14h-3.6z"/></svg>';
+const KROK_POSUNU = { ArrowLeft: -5, ArrowDown: -5, ArrowRight: 5, ArrowUp: 5, PageDown: -30, PageUp: 30 };
+let cekajiciPosun = null; // {id, cas}: přetočení nahrávky, která ještě nemá načtenou délku
+let tazeni = null; // posuvník, kterým uživatel právě táhne
+
+// Nastaví do přehrávače nahrávku místa. Vrací false, když místo nahrávku nemá.
+function nactiZvuk(id) {
   const m = id === "rakovnik" ? stav.rakovnik : stav.podleId.get(id);
   const soubor = m?.audio?.cs?.soubor;
-  if (!soubor) return;
+  if (!soubor) return false;
   if (audio.dataset.id !== id) {
+    cekajiciPosun = null;
     audio.src = soubor;
     audio.dataset.id = id;
   }
+  return true;
+}
+
+function prehraj(id) {
+  if (!nactiZvuk(id)) return;
   if (audio.paused) audio.play().catch(() => zprava(t("zvukNejde")));
   else audio.pause();
 }
 
+function poloha(id) {
+  if (audio.dataset.id !== id) return 0;
+  return cekajiciPosun ? cekajiciPosun.cas : audio.currentTime;
+}
+
+function pretoc(id, cas) {
+  if (!nactiZvuk(id)) return;
+  cas = Math.max(0, cas);
+  if (audio.readyState >= HTMLMediaElement.HAVE_METADATA) {
+    cekajiciPosun = null;
+    audio.currentTime = Math.min(cas, audio.duration || cas);
+  } else {
+    // Délka ještě není známá: přetočí se po načtení (i když se pak teprve zmáčkne Přehrát).
+    cekajiciPosun = { id, cas };
+    if (audio.paused && audio.networkState !== HTMLMediaElement.NETWORK_LOADING) {
+      audio.preload = "metadata";
+      audio.load();
+    }
+  }
+  aktualizujPrehravac();
+}
+
+function ukazPolohu(p, ted, celkem) {
+  const posuvnik = p.querySelector(".prehravac-posuvnik");
+  if (Number(posuvnik.max) !== celkem) posuvnik.max = celkem;
+  posuvnik.value = ted;
+  posuvnik.style.setProperty("--f", celkem ? Math.min(1, ted / celkem) : 0);
+  posuvnik.setAttribute("aria-valuetext", t("polohaNahravky", stopaz(ted), stopaz(celkem)));
+  p.querySelector(".prehravac-cas").textContent = ted > 0 ? `${stopaz(ted)} / ${stopaz(celkem)}` : stopaz(celkem);
+}
+
 function aktualizujPrehravac() {
   const hraje = !audio.paused && !audio.ended;
-  $$(".prehravac").forEach((tl) => {
-    const tento = tl.dataset.id === audio.dataset.id;
+  $$(".prehravac").forEach((p) => {
+    const tento = p.dataset.id === audio.dataset.id;
     const aktivni = tento && hraje;
-    tl.setAttribute("aria-pressed", aktivni);
-    tl.querySelector(".kolo").innerHTML = aktivni
-      ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.6v14H7zm6.4 0H17v14h-3.6z"/></svg>'
-      : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6L19 12z"/></svg>';
-    const delkaZvuku = Number(tl.querySelector(".prehravac-cas").dataset.delka);
-    const celkem = tento && audio.duration ? audio.duration : delkaZvuku;
-    const ted = tento ? audio.currentTime : 0;
-    tl.style.setProperty("--p", `${celkem ? (ted / celkem) * 100 : 0}%`);
-    tl.querySelector(".prehravac-prubeh i").style.width = `${celkem ? (ted / celkem) * 100 : 0}%`;
-    tl.querySelector(".prehravac-cas").textContent = tento && ted > 0 ? `${stopaz(ted)} / ${stopaz(celkem)}` : stopaz(delkaZvuku);
+    const kolo = p.querySelector(".kolo");
+    if (kolo.getAttribute("aria-pressed") !== String(aktivni)) {
+      kolo.setAttribute("aria-pressed", aktivni);
+      kolo.innerHTML = aktivni ? IKONA_PAUZA : IKONA_PREHRAT;
+    }
+    if (tazeni?.prehravac === p) return;
+    const celkem = tento && audio.duration ? audio.duration : Number(p.querySelector(".prehravac-cas").dataset.delka);
+    ukazPolohu(p, poloha(p.dataset.id), celkem);
+  });
+}
+
+// Posuvník: myš i prst kdekoli na liště (na iPhonu jde u běžného posuvníku chytit jen kolečko),
+// klávesy šipky po 5 s a PageUp/PageDown po 30 s, Home a End, čtečky obrazovky přes change.
+function zalozPosuvniky() {
+  const hodnota = (posuvnik, x) => {
+    const r = posuvnik.getBoundingClientRect();
+    return Math.min(1, Math.max(0, (x - r.left - 7) / (r.width - 14))) * Number(posuvnik.max);
+  };
+  addEventListener("pointerdown", (e) => {
+    const posun = e.target.closest?.(".prehravac-posun");
+    if (!posun || (e.pointerType === "mouse" && e.button !== 0)) return;
+    const prehravac = posun.closest(".prehravac");
+    tazeni = { prehravac, posuvnik: posun.firstElementChild };
+    posun.setPointerCapture(e.pointerId);
+    prehravac.classList.add("tazeni");
+    ukazPolohu(prehravac, hodnota(tazeni.posuvnik, e.clientX), Number(tazeni.posuvnik.max));
+  });
+  addEventListener("pointermove", (e) => {
+    if (tazeni) ukazPolohu(tazeni.prehravac, hodnota(tazeni.posuvnik, e.clientX), Number(tazeni.posuvnik.max));
+  });
+  const konec = (e) => {
+    if (!tazeni) return;
+    const { prehravac, posuvnik } = tazeni;
+    tazeni = null;
+    prehravac.classList.remove("tazeni");
+    // Při zrušení (prst začal posouvat stránku) se nepřetáčí.
+    if (e.type === "pointerup") pretoc(prehravac.dataset.id, hodnota(posuvnik, e.clientX));
+    else aktualizujPrehravac();
+  };
+  addEventListener("pointerup", konec);
+  addEventListener("pointercancel", konec);
+  addEventListener("keydown", (e) => {
+    const krok = KROK_POSUNU[e.key];
+    if (!krok || !e.target.classList?.contains("prehravac-posuvnik")) return;
+    e.preventDefault();
+    const id = e.target.closest(".prehravac").dataset.id;
+    pretoc(id, Math.min(Number(e.target.max), poloha(id) + krok));
+  });
+  addEventListener("change", (e) => {
+    if (e.target.classList?.contains("prehravac-posuvnik")) pretoc(e.target.closest(".prehravac").dataset.id, Number(e.target.value));
   });
 }
 
