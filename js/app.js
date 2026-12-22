@@ -717,6 +717,7 @@ function vykresliStart(m) {
       ${obrazek ? "" : `<button class="tlacitko maly" type="button" data-akce="zpet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg>${esc(t("zpet"))}</button>`}
       <h2 id="detail-nazev" tabindex="-1">${esc(z(m.nazev))}</h2>
       <ul class="stitky"><li class="stitek">${esc(m.adresa)}</li></ul>
+      ${prehravacHtml(m)}
       <p class="detail-text">${esc(z(m.text))}</p>
       <div class="detail-akce">
         <a class="tlacitko hlavni" href="${navigaceUrl(m)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 20 4l-7.5 16-1.8-6.7z"/></svg>${esc(t("navigovat"))}</a>
@@ -726,6 +727,7 @@ function vykresliStart(m) {
     </div>
   </article>`;
   if (m.kdysi) zalozSrovnani($("#pohled-detail .srovnani"));
+  aktualizujPrehravac();
 }
 
 function vykresliDetail(m) {

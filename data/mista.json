@@ -8,24 +8,30 @@
    "cs": "Informační centrum",
    "en": "Information centre"
   },
-  "adresa": "Husovo náměstí 114",
+  "adresa": "Husovo náměstí 167",
   "text": {
-   "cs": "Trasy začínají u Městského informačního centra na Husově náměstí 114. Otevřeno je ve všední dny od 9 do 17 hodin. O víkendu poradí pobočka v roubence Lechnýřovna, která má otevřeno každý den od 10 do 12 a od 13 do 17 hodin.",
-   "en": "Routes start at the Town Information Centre, Husovo náměstí 114. It is open on weekdays from 9 am to 5 pm. At weekends, ask at its branch in the Lechnýřovna log house, open daily from 10 am to noon and from 1 pm to 5 pm."
+   "cs": "Trasy začínají u Městského informačního centra na Husově náměstí 167. Najdete ho ve žluté budově vedle prosklené části městské knihovny, vchod je ze Žižkova náměstí. Knihovna se otevřela v roce 2023. Vznikla přestavbou tří domů, mezi nimi i rohového domu z roku 1847, kde sídlila Měšťanská beseda. Prosklená část nahradila bývalou školní jídelnu z 80. let. V infocentru poradí s ubytováním, jídlem i dopravou, řeknou, co se ve městě koná, a prodají mapy, průvodce a suvenýry. Otevřeno je ve všední dny od 9 do 17 hodin. O víkendu poradí pobočka v roubence Lechnýřovna v ulici V Hradbách, která má otevřeno každý den od 10 do 12 a od 13 do 17 hodin.",
+   "en": "Routes start at the Town Information Centre, Husovo náměstí 167. It is in the yellow building next to the glass wing of the town library, entered from Žižkovo náměstí. The library opened in 2023. It was created by rebuilding three houses, including the corner house from 1847 that was home to the Měšťanská beseda, the town's burghers' club. The glass wing replaced a former school canteen from the 1980s. The centre can advise on accommodation, food and transport, tell you what's on in town, and sells maps, guidebooks and souvenirs. It is open on weekdays from 9 am to 5 pm. At weekends, ask at its branch in the Lechnýřovna log house on V Hradbách street, open daily from 10 am to noon and from 1 pm to 5 pm."
   },
   "kdysi": {
    "soubor": "infocentrum-1",
    "w": 1107,
    "h": 1058,
    "obdobi": {
-    "cs": "před stavbou nového infocentra",
-    "en": "before the new information centre was built"
+    "cs": "před stavbou nové knihovny",
+    "en": "before the new library was built"
    },
    "stary": {
     "autor": "Google Street View"
    },
    "dnes": {
     "autor": "zaslal Daniel Jakubský"
+   }
+  },
+  "audio": {
+   "cs": {
+    "soubor": "media/audio/start.mp3",
+    "delka": 52
    }
   }
  },
@@ -272,8 +278,8 @@
    "id": "dum-frantiska-otty",
    "oblast": "mesto",
    "kat": "pamatky",
-   "lat": 50.10441,
-   "lon": 13.73185,
+   "lat": 50.104547,
+   "lon": 13.729829,
    "vaha": 2,
    "zastavka": 3,
    "nazev": {
@@ -838,8 +844,8 @@
    "id": "byvale-ghetto",
    "oblast": "mesto",
    "kat": "pamatky",
-   "lat": 50.10603,
-   "lon": 13.73004,
+   "lat": 50.105918,
+   "lon": 13.730108,
    "vaha": 2,
    "zastavka": 5,
    "nazev": {
