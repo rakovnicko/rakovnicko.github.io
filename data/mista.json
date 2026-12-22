@@ -91,7 +91,7 @@
     }
    },
    "kdysi": {
-    "soubor": "husovo-namesti",
+    "soubor": "husovo-namesti-2",
     "w": 847,
     "h": 510,
     "obdobi": {
@@ -168,9 +168,9 @@
     "https://pamatkovykatalog.cz/"
    ],
    "kdysi": {
-    "soubor": "dum-husovo-55",
-    "w": 1165,
-    "h": 1205,
+    "soubor": "dum-husovo-55-2",
+    "w": 1200,
+    "h": 1057,
     "obdobi": {
      "cs": "kresba renesanční podoby před přestavbou v 80. letech 19. století",
      "en": "drawing of the Renaissance front before the 1880s rebuilding"
@@ -282,7 +282,7 @@
     "https://rakovnicky.denik.cz/zpravy_region/frantisek-otta-venoval-rakovniku-pres-pul-stoleti-zivota-20200420.html"
    ],
    "kdysi": {
-    "soubor": "dum-frantiska-otty",
+    "soubor": "dum-frantiska-otty-2",
     "w": 1079,
     "h": 1154,
     "obdobi": {
@@ -333,7 +333,7 @@
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/namesti/"
    ],
    "kdysi": {
-    "soubor": "radnice",
+    "soubor": "radnice-2",
     "w": 1108,
     "h": 1528,
     "obdobi": {
@@ -383,7 +383,7 @@
     "https://cs.wikipedia.org/wiki/Mariánský_sloup_(Rakovník)"
    ],
    "kdysi": {
-    "soubor": "mariansky-sloup",
+    "soubor": "mariansky-sloup-2",
     "w": 1200,
     "h": 2042,
     "obdobi": {
@@ -443,7 +443,7 @@
     }
    },
    "kdysi": {
-    "soubor": "kostel-sv-bartolomeje",
+    "soubor": "kostel-sv-bartolomeje-2",
     "w": 1200,
     "h": 1738,
     "obdobi": {
@@ -487,7 +487,7 @@
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/zakosteli/"
    ],
    "kdysi": {
-    "soubor": "zvonice",
+    "soubor": "zvonice-2",
     "w": 1200,
     "h": 1600,
     "obdobi": {
@@ -582,9 +582,9 @@
     }
    },
    "kdysi": {
-    "soubor": "prazska-brana",
-    "w": 922,
-    "h": 1250,
+    "soubor": "prazska-brana-2",
+    "w": 1200,
+    "h": 1434,
     "obdobi": {
      "cs": "kolem roku 1900 (odhad)",
      "en": "around 1900 (estimate)"
@@ -593,7 +593,7 @@
      "autor": "z archivu Jiřího Petrboka"
     },
     "dnes": {
-     "autor": "zaslal Jiří Petrbok"
+     "autor": "zaslal Daniel Jakubský"
     }
    }
   },
@@ -695,7 +695,7 @@
     "https://cs.wikipedia.org/wiki/Lechnýřovna"
    ],
    "kdysi": {
-    "soubor": "lechnyrovna",
+    "soubor": "lechnyrovna-2",
     "w": 690,
     "h": 457,
     "obdobi": {
@@ -755,7 +755,7 @@
     }
    },
    "kdysi": {
-    "soubor": "vysoka-brana",
+    "soubor": "vysoka-brana-2",
     "w": 900,
     "h": 1505,
     "obdobi": {
@@ -802,7 +802,7 @@
     "https://cs.wikipedia.org/wiki/Samsonův_dům"
    ],
    "kdysi": {
-    "soubor": "dum-u-samsona",
+    "soubor": "dum-u-samsona-2",
     "w": 1200,
     "h": 790,
     "obdobi": {
@@ -848,7 +848,7 @@
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/"
    ],
    "kdysi": {
-    "soubor": "byvale-ghetto",
+    "soubor": "byvale-ghetto-2",
     "w": 1200,
     "h": 778,
     "obdobi": {
@@ -895,7 +895,7 @@
     "https://cs.wikipedia.org/wiki/Seznam_kulturních_památek_v_Rakovníku"
    ],
    "kdysi": {
-    "soubor": "ceska-chalupa",
+    "soubor": "ceska-chalupa-2",
     "w": 1010,
     "h": 799,
     "obdobi": {
@@ -1010,7 +1010,7 @@
     "https://cs.wikipedia.org/wiki/Sokolovna_v_Rakovníku"
    ],
    "kdysi": {
-    "soubor": "sokolovna",
+    "soubor": "sokolovna-2",
     "w": 1200,
     "h": 748,
     "obdobi": {
@@ -1066,7 +1066,7 @@
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/pamatky-1/"
    ],
    "kdysi": {
-    "soubor": "tylovo-divadlo",
+    "soubor": "tylovo-divadlo-2",
     "w": 1200,
     "h": 755,
     "obdobi": {
@@ -1152,6 +1152,21 @@
      "soubor": "media/audio/hrbitov-trojice.mp3",
      "delka": 41
     }
+   },
+   "kdysi": {
+    "soubor": "hrbitov-trojice-2",
+    "w": 1200,
+    "h": 1045,
+    "obdobi": {
+     "cs": "akvarel z roku 1953",
+     "en": "watercolour from 1953"
+    },
+    "stary": {
+     "autor": "z archivu Jiřího Petrboka"
+    },
+    "dnes": {
+     "autor": "Daniel Jakubský"
+    }
    }
   },
   {
@@ -1180,7 +1195,7 @@
     "https://en.wikipedia.org/wiki/Emil_Burian"
    ],
    "kdysi": {
-    "soubor": "pomnik-burianu",
+    "soubor": "pomnik-burianu-2",
     "w": 1200,
     "h": 920,
     "obdobi": {
@@ -1225,7 +1240,7 @@
     "https://cs.wikipedia.org/wiki/Kostel_svatého_Jiljí_(Rakovník)"
    ],
    "kdysi": {
-    "soubor": "kostel-sv-jilji",
+    "soubor": "kostel-sv-jilji-2",
     "w": 1200,
     "h": 677,
     "obdobi": {
@@ -1281,7 +1296,7 @@
     }
    },
    "kdysi": {
-    "soubor": "pivovar-rakovnik",
+    "soubor": "pivovar-rakovnik-2",
     "w": 1200,
     "h": 766,
     "obdobi": {

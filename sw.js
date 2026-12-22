@@ -4,7 +4,7 @@
 // GitHub Pages posílá soubory s platností 10 minut. Kód a data se proto vždy ověřují
 // u serveru (cache: no-cache), jinak by se nová verze objevila až po té době.
 
-const VERZE = "rakovnicko-9";
+const VERZE = "rakovnicko-10";
 const APLIKACE = `${VERZE}-aplikace`;
 const MEDIA = `${VERZE}-media`;
 const MAPA = "rakovnicko-mapa";
@@ -64,7 +64,8 @@ async function nejdrivCache(pozadavek, nazev) {
   const cache = await caches.open(nazev);
   const ulozena = await cache.match(pozadavek);
   if (ulozena) return ulozena;
-  const odpoved = await fetch(pozadavek);
+  // Ověřit u serveru, jinak by se do nové mezipaměti mohla uložit stará kopie z prohlížeče.
+  const odpoved = await fetch(pozadavek, { cache: "no-cache" });
   if (odpoved.ok) cache.put(pozadavek, odpoved.clone());
   return odpoved;
 }
