@@ -13,20 +13,9 @@
    "cs": "Trasy začínají u Městského informačního centra na Husově náměstí 167. Najdete ho ve žluté budově vedle prosklené části městské knihovny, vchod je ze Žižkova náměstí. Knihovna se otevřela v roce 2023. Vznikla přestavbou tří domů, mezi nimi i rohového domu z roku 1847, kde sídlila Měšťanská beseda. Prosklená část nahradila bývalou školní jídelnu z 80. let. V infocentru poradí s ubytováním, jídlem i dopravou, řeknou, co se ve městě koná, a prodají mapy, průvodce a suvenýry. Otevřeno je ve všední dny od 9 do 17 hodin. O víkendu poradí pobočka v roubence Lechnýřovna v ulici V Hradbách, která má otevřeno každý den od 10 do 12 a od 13 do 17 hodin.",
    "en": "Routes start at the Town Information Centre, Husovo náměstí 167. It is in the yellow building next to the glass wing of the town library, entered from Žižkovo náměstí. The library opened in 2023. It was created by rebuilding three houses, including the corner house from 1847 that was home to the Měšťanská beseda, the town's burghers' club. The glass wing replaced a former school canteen from the 1980s. The centre can advise on accommodation, food and transport, tell you what's on in town, and sells maps, guidebooks and souvenirs. It is open on weekdays from 9 am to 5 pm. At weekends, ask at its branch in the Lechnýřovna log house on V Hradbách street, open daily from 10 am to noon and from 1 pm to 5 pm."
   },
-  "kdysi": {
-   "soubor": "infocentrum-1",
-   "w": 1107,
-   "h": 1058,
-   "obdobi": {
-    "cs": "před stavbou nové knihovny",
-    "en": "before the new library was built"
-   },
-   "stary": {
-    "autor": "Google Street View"
-   },
-   "dnes": {
-    "autor": "zaslal Daniel Jakubský"
-   }
+  "foto": {
+   "soubor": "infocentrum-2",
+   "autor": "zaslal Daniel Jakubský"
   },
   "audio": {
    "cs": {
@@ -1033,9 +1022,9 @@
     "https://cs.wikipedia.org/wiki/Sokolovna_v_Rakovníku"
    ],
    "kdysi": {
-    "soubor": "sokolovna-6",
+    "soubor": "sokolovna-7",
     "w": 1200,
-    "h": 659,
+    "h": 697,
     "obdobi": {
      "cs": "fotografie z roku 1926, dvanáct let po otevření",
      "en": "photograph from 1926, twelve years after the opening"
@@ -1047,11 +1036,7 @@
      "licence": "volné dílo"
     },
     "dnes": {
-     "autor": "ŠJů",
-     "rok": "2021",
-     "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Tyr%C5%A1ova_%C4%8Dp._733,_sokolovna.jpg",
-     "licence": "CC BY 4.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/deed.cs"
+     "autor": "zaslal Daniel Jakubský"
     }
    },
    "audio": {
@@ -2145,6 +2130,53 @@
     "cs": {
      "soubor": "media/audio/dum-palackeho-72.mp3",
      "delka": 39
+    }
+   }
+  },
+  {
+   "id": "mestska-knihovna",
+   "oblast": "mesto",
+   "kat": "pamatky",
+   "lat": 50.1042929,
+   "lon": 13.7325122,
+   "vaha": 1,
+   "poradi": 32,
+   "zastavka": 5,
+   "nazev": {
+    "cs": "Městská knihovna Rakovník",
+    "en": "Rakovník Town Library"
+   },
+   "text": {
+    "cs": "Knihovnu založil lékař Matěj Dobromil Štembera, který na ni sehnal knihy od pražských vlastenců. Za den založení se považuje 28. únor 1841, kdy bylo půjčování ohlášeno při bohoslužbě v kostele sv. Bartoloměje. Knihovna se pak mnohokrát stěhovala, v roce 1861 třeba na radnici, kde ji spojili s městským archivem. V roce 1989 se přestěhovala do domu U Červeného raka na Husově náměstí. Ten spolu se sousedními domy prošel přestavbou a v roce 2023 se tu otevřela nová knihovna. Rohový dům z roku 1847 býval sídlem Měšťanské besedy, která tu pořádala koncerty a divadlo. Moderní prosklená část nahradila školní jídelnu z 80. let. Knihovna má kolem 86 tisíc knih a spravuje i roubenku Lechnýřovnu.",
+    "en": "The library was founded by the physician Matěj Dobromil Štembera, who collected books for it from patriots in Prague. Its founding date is taken to be 28 February 1841, when lending was announced during a service in St Bartholomew's church. The library then moved many times; in 1861, for example, it went to the town hall and was merged with the town archive. In 1989 it moved into the U Červeného raka (Red Crayfish) house on Husovo náměstí. Together with the neighbouring houses, this was rebuilt, and the new library opened here in 2023. The corner house from 1847 was home to the Měšťanská beseda, the burghers' club, which held concerts and plays here. The modern glass wing replaced a school canteen from the 1980s. The library holds around 86,000 books and also runs the Lechnýřovna log house."
+   },
+   "foto": {
+    "soubor": "mestska-knihovna",
+    "autor": "zaslal Daniel Jakubský"
+   },
+   "zdroje": [
+    "https://cs.wikipedia.org/wiki/Městská_knihovna_Rakovník",
+    "https://www.archiweb.cz/en/n/home/nova-rakovnicka-knihovna-je-hotova-stane-se-i-kulturnim-centrem"
+   ],
+   "kdysi": {
+    "soubor": "mestska-knihovna-1",
+    "w": 1107,
+    "h": 1058,
+    "obdobi": {
+     "cs": "před stavbou nové knihovny, otevřené v roce 2023",
+     "en": "before the new library, opened in 2023, was built"
+    },
+    "stary": {
+     "autor": "Google Street View"
+    },
+    "dnes": {
+     "autor": "zaslal Daniel Jakubský"
+    }
+   },
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/mestska-knihovna.mp3",
+     "delka": 57
     }
    }
   }
