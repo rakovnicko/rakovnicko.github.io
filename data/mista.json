@@ -977,9 +977,9 @@
     "https://cs.wikipedia.org/wiki/Seznam_kulturních_památek_v_Rakovníku"
    ],
    "kdysi": {
-    "soubor": "ceska-chalupa-6",
-    "w": 820,
-    "h": 733,
+    "soubor": "ceska-chalupa-7",
+    "w": 760,
+    "h": 745,
     "obdobi": {
      "cs": "rok neznámý",
      "en": "year unknown"
@@ -988,7 +988,11 @@
      "autor": "z archivu Jiřího Petrboka"
     },
     "dnes": {
-     "autor": "zaslal Jiří Petrbok"
+     "autor": "ŠJů",
+     "rok": "2021",
+     "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_U_Hlubok%C3%A9_studny_%C4%8Dp._133,_%C4%8Cesk%C3%A1_chalupa.jpg",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
     }
    },
    "adresa": null,
@@ -2389,6 +2393,44 @@
     "en": {
      "soubor": "media/audio/en/mestska-knihovna.mp3",
      "delka": 61
+    }
+   }
+  },
+  {
+   "id": "obchodni-akademie",
+   "oblast": "mesto",
+   "kat": "pamatky",
+   "lat": 50.10209,
+   "lon": 13.737649,
+   "vaha": 1,
+   "poradi": 33,
+   "zastavka": 3,
+   "nazev": {
+    "cs": "Masarykova obchodní a zemědělská akademie",
+    "en": "Masaryk Business and Agricultural Academy"
+   },
+   "text": {
+    "cs": "Funkcionalistickou budovu obchodní akademie v Pražské ulici navrhl architekt František Albert Libra, který v roce 1925 vyhrál architektonickou soutěž. Obchodní škola vznikla už v roce 1919, protože rostoucí rakovnický průmysl, například keramické závody nebo továrna na mýdlo, potřeboval vzdělané úředníky. Nová budova se stavěla v letech 1928–1929 a stála přes 4,5 milionu korun, které zaplatilo město spolu se spořitelnou. Libra v ní místo klasických tříd navrhl učebny podobné moderním kancelářím. Škola se otevřela 2. března 1930 a město ji pojmenovalo po T. G. Masarykovi jako dárek k jeho 80. narozeninám. Na konci války tu byl německý vojenský lazaret. V roce 1951 Masarykovo jméno ze školy zmizelo a vrátilo se až v 90. letech. Od září 2025 je spojená se zemědělskou školou, jejíž počátky sahají do roku 1864.",
+    "en": "The functionalist building of the business academy on Pražská street was designed by the architect František Albert Libra, who won an architectural competition in 1925. The business school itself was founded in 1919, because the growing industry of Rakovník, such as the ceramics works or the soap factory, needed trained clerks. The new building went up in 1928–1929 and cost over 4.5 million crowns, paid for by the town together with the savings bank. Instead of traditional classrooms, Libra designed rooms resembling modern offices. The school opened on 2 March 1930, and the town named it after T. G. Masaryk as a gift for his 80th birthday. At the end of the war it housed a German military hospital. In 1951 the name of Masaryk was dropped from the school, and it only returned in the 1990s. Since September 2025 the school has been merged with the agricultural school, whose origins go back to 1864."
+   },
+   "foto": {
+    "soubor": "obchodni-akademie",
+    "autor": "ŠJů",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Rakovn%C3%ADk,_Pra%C5%BEsk%C3%A1_%C4%8Dp._1222,_Masarykova_obchodn%C3%AD_akademie.jpg"
+   },
+   "zdroje": [
+    "https://cs.wikipedia.org/wiki/Masarykova_obchodní_a_zemědělská_akademie_Rakovník"
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/obchodni-akademie.mp3",
+     "delka": 68
+    },
+    "en": {
+     "soubor": "media/audio/en/obchodni-akademie.mp3",
+     "delka": 69
     }
    }
   }
