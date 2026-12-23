@@ -2100,6 +2100,53 @@
      "delka": 21
     }
    }
+  },
+  {
+   "id": "dum-palackeho-72",
+   "oblast": "mesto",
+   "kat": "pamatky",
+   "lat": 50.1052916,
+   "lon": 13.726491,
+   "vaha": 1,
+   "poradi": 31,
+   "zastavka": 3,
+   "nazev": {
+    "cs": "Měšťanský dům U Bílého lva",
+    "en": "Burgher house at the White Lion"
+   },
+   "text": {
+    "cs": "Velký dům uprostřed severní strany Palackého ulice patří k nejlépe dochovaným pozdně klasicistním domům ve městě. Pochází z doby kolem roku 1848 a má téměř neporušenou fasádu i cenné interiéry. Býval v něm hotel a hostinec U Bílého lva. Na staré fotografii je na pásu nad přízemím nápis Hotel U Bílého lva, dnes tam stojí Dům U Bílého lva. Nápis Knihtiskárna na sousedním domě vpravo vydržel dodnes. V roce 2008 dům prošel rekonstrukcí a v přízemí je dnes restaurace. Je kulturní památkou.",
+    "en": "This large house in the middle of the north side of Palackého Street is one of the best-preserved late Neoclassical houses in town. It dates from around 1848 and keeps an almost intact facade and valuable interiors. It used to be the White Lion hotel and inn. In the old photograph the band above the ground floor reads Hotel U Bílého lva; today it reads Dům U Bílého lva, the White Lion House. The Knihtiskárna (printing works) sign on the neighbouring house to the right has survived to this day. The house was renovated in 2008 and now has a restaurant on the ground floor. It is a listed cultural monument."
+   },
+   "foto": {
+    "soubor": "dum-palackeho-72",
+    "autor": "zaslal Daniel Jakubský"
+   },
+   "zdroje": [
+    "https://pamatkovykatalog.cz/mestansky-dum-14527854",
+    "https://www.odumdal.cz/projekt/dum-u-bileho-lva/"
+   ],
+   "kdysi": {
+    "soubor": "dum-palackeho-72-1",
+    "w": 1200,
+    "h": 900,
+    "obdobi": {
+     "cs": "první polovina 20. století, ještě s hotelem U Bílého lva (odhad)",
+     "en": "first half of the 20th century, still with the White Lion hotel (estimate)"
+    },
+    "stary": {
+     "autor": "zaslal Daniel Jakubský"
+    },
+    "dnes": {
+     "autor": "zaslal Daniel Jakubský"
+    }
+   },
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/dum-palackeho-72.mp3",
+     "delka": 39
+    }
+   }
   }
  ]
 }
