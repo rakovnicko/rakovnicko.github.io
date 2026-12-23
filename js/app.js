@@ -700,10 +700,16 @@ function nazevZdroje(url) {
   return host.replace(/^www\./, "");
 }
 
+// Nahrávka v jazyce aplikace, a když chybí, tak česká.
+function nahravka(m) {
+  return m?.audio?.[aktualniJazyk()] ?? m?.audio?.cs;
+}
+
 function prehravacHtml(m) {
-  const a = m.audio?.cs;
+  const a = nahravka(m);
   if (!a) return "";
-  const popis = aktualniJazyk() === "cs" ? t("poslechnout") : t("poslechnoutCesky");
+  const jenCesky = a === m.audio.cs && aktualniJazyk() !== "cs";
+  const popis = jenCesky ? t("poslechnoutCesky") : t("poslechnout");
   // Celý pruh spouští a zastavuje přehrávání, posuvník pod popisem přetáčí.
   return `<div class="prehravac" data-akce="prehrat" data-id="${m.id}">
       <button class="kolo" type="button" data-akce="prehrat" data-id="${m.id}" aria-pressed="false" aria-label="${esc(popis)}">${IKONA_PREHRAT}</button>
@@ -711,7 +717,7 @@ function prehravacHtml(m) {
         <div class="prehravac-popis"><span>${esc(popis)}</span><span class="prehravac-cas" data-delka="${a.delka}">${stopaz(a.delka)}</span></div>
         <div class="prehravac-posun" data-akce="posun"><input class="prehravac-posuvnik" type="range" min="0" max="${a.delka}" step="1" value="0" aria-label="${esc(t("posunNahravky"))}" aria-valuetext="${esc(t("polohaNahravky", stopaz(0), stopaz(a.delka)))}"></div>
       </div>
-    </div>${aktualniJazyk() === "cs" ? "" : `<p class="poznamka">${esc(t("zvukJenCesky"))}</p>`}`;
+    </div>${jenCesky ? `<p class="poznamka">${esc(t("zvukJenCesky"))}</p>` : ""}`;
 }
 
 function vykresliStart(m) {
@@ -909,7 +915,7 @@ let tazeni = null; // posuvník, kterým uživatel právě táhne
 // Nastaví do přehrávače nahrávku místa. Vrací false, když místo nahrávku nemá.
 function nactiZvuk(id) {
   const m = id === "rakovnik" ? stav.rakovnik : stav.podleId.get(id);
-  const soubor = m?.audio?.cs?.soubor;
+  const soubor = nahravka(m)?.soubor;
   if (!soubor) return false;
   if (audio.dataset.id !== id) {
     cekajiciPosun = null;
@@ -917,6 +923,19 @@ function nactiZvuk(id) {
     audio.dataset.id = id;
   }
   return true;
+}
+
+// Po přepnutí jazyka zastaví nahrávku, která má v novém jazyce jiný soubor.
+function srovnejJazykZvuku() {
+  const id = audio.dataset.id;
+  if (!id) return;
+  const soubor = nahravka(id === "rakovnik" ? stav.rakovnik : stav.podleId.get(id))?.soubor;
+  if (audio.getAttribute("src") === soubor) return;
+  audio.pause();
+  cekajiciPosun = null;
+  delete audio.dataset.id;
+  audio.removeAttribute("src");
+  audio.load();
 }
 
 function prehraj(id) {
@@ -1262,6 +1281,7 @@ function oznacJazyk() {
 
 function zmenJazyk(j) {
   nastavJazyk(j);
+  srovnejJazykZvuku();
   localStorage.setItem("rakovnicko-jazyk", j);
   prelozStranku();
   oznacJazyk();

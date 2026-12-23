@@ -21,6 +21,10 @@
    "cs": {
     "soubor": "media/audio/start.mp3",
     "delka": 52
+   },
+   "en": {
+    "soubor": "media/audio/en/start.mp3",
+    "delka": 55
    }
   }
  },
@@ -94,6 +98,10 @@
     "cs": {
      "soubor": "media/audio/husovo-namesti.mp3",
      "delka": 47
+    },
+    "en": {
+     "soubor": "media/audio/en/husovo-namesti.mp3",
+     "delka": 50
     }
    },
    "kdysi": {
@@ -143,6 +151,10 @@
     "cs": {
      "soubor": "media/audio/dum-husovo-54.mp3",
      "delka": 23
+    },
+    "en": {
+     "soubor": "media/audio/en/dum-husovo-54.mp3",
+     "delka": 25
     }
    }
   },
@@ -192,6 +204,10 @@
     "cs": {
      "soubor": "media/audio/dum-husovo-55.mp3",
      "delka": 24
+    },
+    "en": {
+     "soubor": "media/audio/en/dum-husovo-55.mp3",
+     "delka": 24
     }
    }
   },
@@ -226,6 +242,10 @@
     "cs": {
      "soubor": "media/audio/dum-vysoka-81.mp3",
      "delka": 25
+    },
+    "en": {
+     "soubor": "media/audio/en/dum-vysoka-81.mp3",
+     "delka": 27
     }
    }
   },
@@ -259,6 +279,10 @@
    "audio": {
     "cs": {
      "soubor": "media/audio/dum-vysoka-83.mp3",
+     "delka": 17
+    },
+    "en": {
+     "soubor": "media/audio/en/dum-vysoka-83.mp3",
      "delka": 17
     }
    }
@@ -307,6 +331,10 @@
     "cs": {
      "soubor": "media/audio/dum-frantiska-otty.mp3",
      "delka": 52
+    },
+    "en": {
+     "soubor": "media/audio/en/dum-frantiska-otty.mp3",
+     "delka": 51
     }
    }
   },
@@ -356,6 +384,10 @@
    "audio": {
     "cs": {
      "soubor": "media/audio/radnice.mp3",
+     "delka": 26
+    },
+    "en": {
+     "soubor": "media/audio/en/radnice.mp3",
      "delka": 26
     }
    }
@@ -411,6 +443,10 @@
     "cs": {
      "soubor": "media/audio/mariansky-sloup.mp3",
      "delka": 28
+    },
+    "en": {
+     "soubor": "media/audio/en/mariansky-sloup.mp3",
+     "delka": 30
     }
    }
   },
@@ -446,6 +482,10 @@
     "cs": {
      "soubor": "media/audio/kostel-sv-bartolomeje.mp3",
      "delka": 39
+    },
+    "en": {
+     "soubor": "media/audio/en/kostel-sv-bartolomeje.mp3",
+     "delka": 42
     }
    },
    "kdysi": {
@@ -515,6 +555,10 @@
     "cs": {
      "soubor": "media/audio/zvonice.mp3",
      "delka": 27
+    },
+    "en": {
+     "soubor": "media/audio/en/zvonice.mp3",
+     "delka": 29
     }
    }
   },
@@ -549,6 +593,10 @@
     "cs": {
      "soubor": "media/audio/pieta.mp3",
      "delka": 37
+    },
+    "en": {
+     "soubor": "media/audio/en/pieta.mp3",
+     "delka": 38
     }
    }
   },
@@ -585,6 +633,10 @@
     "cs": {
      "soubor": "media/audio/prazska-brana.mp3",
      "delka": 32
+    },
+    "en": {
+     "soubor": "media/audio/en/prazska-brana.mp3",
+     "delka": 33
     }
    },
    "kdysi": {
@@ -635,6 +687,10 @@
     "cs": {
      "soubor": "media/audio/muzeum-tgm.mp3",
      "delka": 45
+    },
+    "en": {
+     "soubor": "media/audio/en/muzeum-tgm.mp3",
+     "delka": 47
     }
    }
   },
@@ -669,6 +725,10 @@
     "cs": {
      "soubor": "media/audio/gymnazium.mp3",
      "delka": 38
+    },
+    "en": {
+     "soubor": "media/audio/en/gymnazium.mp3",
+     "delka": 39
     }
    }
   },
@@ -722,6 +782,10 @@
     "cs": {
      "soubor": "media/audio/lechnyrovna.mp3",
      "delka": 35
+    },
+    "en": {
+     "soubor": "media/audio/en/lechnyrovna.mp3",
+     "delka": 32
     }
    }
   },
@@ -758,6 +822,10 @@
     "cs": {
      "soubor": "media/audio/vysoka-brana.mp3",
      "delka": 32
+    },
+    "en": {
+     "soubor": "media/audio/en/vysoka-brana.mp3",
+     "delka": 33
     }
    },
    "kdysi": {
@@ -826,6 +894,10 @@
     "cs": {
      "soubor": "media/audio/dum-u-samsona.mp3",
      "delka": 25
+    },
+    "en": {
+     "soubor": "media/audio/en/dum-u-samsona.mp3",
+     "delka": 25
     }
    }
   },
@@ -873,6 +945,10 @@
     "cs": {
      "soubor": "media/audio/byvale-ghetto.mp3",
      "delka": 47
+    },
+    "en": {
+     "soubor": "media/audio/en/byvale-ghetto.mp3",
+     "delka": 48
     }
    }
   },
@@ -920,6 +996,10 @@
     "cs": {
      "soubor": "media/audio/ceska-chalupa.mp3",
      "delka": 31
+    },
+    "en": {
+     "soubor": "media/audio/en/ceska-chalupa.mp3",
+     "delka": 28
     }
    }
   },
@@ -955,6 +1035,10 @@
     "cs": {
      "soubor": "media/audio/rabasova-galerie.mp3",
      "delka": 39
+    },
+    "en": {
+     "soubor": "media/audio/en/rabasova-galerie.mp3",
+     "delka": 38
     }
    }
   },
@@ -990,6 +1074,10 @@
     "cs": {
      "soubor": "media/audio/zidovsky-hrbitov.mp3",
      "delka": 26
+    },
+    "en": {
+     "soubor": "media/audio/en/zidovsky-hrbitov.mp3",
+     "delka": 27
     }
    }
   },
@@ -1043,6 +1131,10 @@
     "cs": {
      "soubor": "media/audio/sokolovna.mp3",
      "delka": 39
+    },
+    "en": {
+     "soubor": "media/audio/en/sokolovna.mp3",
+     "delka": 39
     }
    }
   },
@@ -1092,6 +1184,10 @@
     "cs": {
      "soubor": "media/audio/tylovo-divadlo.mp3",
      "delka": 29
+    },
+    "en": {
+     "soubor": "media/audio/en/tylovo-divadlo.mp3",
+     "delka": 28
     }
    }
   },
@@ -1127,6 +1223,10 @@
     "cs": {
      "soubor": "media/audio/cermakovy-sady.mp3",
      "delka": 34
+    },
+    "en": {
+     "soubor": "media/audio/en/cermakovy-sady.mp3",
+     "delka": 34
     }
    }
   },
@@ -1159,6 +1259,10 @@
     "cs": {
      "soubor": "media/audio/hrbitov-trojice.mp3",
      "delka": 41
+    },
+    "en": {
+     "soubor": "media/audio/en/hrbitov-trojice.mp3",
+     "delka": 40
     }
    },
    "kdysi": {
@@ -1222,6 +1326,10 @@
     "cs": {
      "soubor": "media/audio/pomnik-burianu.mp3",
      "delka": 39
+    },
+    "en": {
+     "soubor": "media/audio/en/pomnik-burianu.mp3",
+     "delka": 35
     }
    }
   },
@@ -1275,6 +1383,10 @@
     "cs": {
      "soubor": "media/audio/kostel-sv-jilji.mp3",
      "delka": 18
+    },
+    "en": {
+     "soubor": "media/audio/en/kostel-sv-jilji.mp3",
+     "delka": 18
     }
    }
   },
@@ -1307,6 +1419,10 @@
     "cs": {
      "soubor": "media/audio/pivovar-rakovnik.mp3",
      "delka": 28
+    },
+    "en": {
+     "soubor": "media/audio/en/pivovar-rakovnik.mp3",
+     "delka": 36
     }
    },
    "kdysi": {
@@ -1357,6 +1473,10 @@
     "cs": {
      "soubor": "media/audio/lexova-vila.mp3",
      "delka": 26
+    },
+    "en": {
+     "soubor": "media/audio/en/lexova-vila.mp3",
+     "delka": 29
     }
    }
   },
@@ -1386,6 +1506,10 @@
    "audio": {
     "cs": {
      "soubor": "media/audio/beranova-vila.mp3",
+     "delka": 22
+    },
+    "en": {
+     "soubor": "media/audio/en/beranova-vila.mp3",
      "delka": 22
     }
    }
@@ -1422,6 +1546,10 @@
     "cs": {
      "soubor": "media/audio/krivoklat.mp3",
      "delka": 36
+    },
+    "en": {
+     "soubor": "media/audio/en/krivoklat.mp3",
+     "delka": 39
     }
    }
   },
@@ -1456,6 +1584,10 @@
    "audio": {
     "cs": {
      "soubor": "media/audio/hamousuv-statek.mp3",
+     "delka": 24
+    },
+    "en": {
+     "soubor": "media/audio/en/hamousuv-statek.mp3",
      "delka": 24
     }
    }
@@ -1492,6 +1624,10 @@
     "cs": {
      "soubor": "media/audio/brdatka.mp3",
      "delka": 20
+    },
+    "en": {
+     "soubor": "media/audio/en/brdatka.mp3",
+     "delka": 18
     }
    }
   },
@@ -1526,6 +1662,10 @@
     "cs": {
      "soubor": "media/audio/klicava.mp3",
      "delka": 17
+    },
+    "en": {
+     "soubor": "media/audio/en/klicava.mp3",
+     "delka": 19
     }
    }
   },
@@ -1560,6 +1700,10 @@
    "audio": {
     "cs": {
      "soubor": "media/audio/tyrov.mp3",
+     "delka": 29
+    },
+    "en": {
+     "soubor": "media/audio/en/tyrov.mp3",
      "delka": 29
     }
    }
@@ -1596,6 +1740,10 @@
     "cs": {
      "soubor": "media/audio/skryje.mp3",
      "delka": 25
+    },
+    "en": {
+     "soubor": "media/audio/en/skryje.mp3",
+     "delka": 28
     }
    }
   },
@@ -1631,6 +1779,10 @@
     "cs": {
      "soubor": "media/audio/krakovec.mp3",
      "delka": 38
+    },
+    "en": {
+     "soubor": "media/audio/en/krakovec.mp3",
+     "delka": 36
     }
    }
   },
@@ -1664,6 +1816,10 @@
    "audio": {
     "cs": {
      "soubor": "media/audio/velka-bukova.mp3",
+     "delka": 29
+    },
+    "en": {
+     "soubor": "media/audio/en/velka-bukova.mp3",
      "delka": 29
     }
    }
@@ -1700,6 +1856,10 @@
     "cs": {
      "soubor": "media/audio/senecka-hora.mp3",
      "delka": 32
+    },
+    "en": {
+     "soubor": "media/audio/en/senecka-hora.mp3",
+     "delka": 31
     }
    }
   },
@@ -1735,6 +1895,10 @@
     "cs": {
      "soubor": "media/audio/olesna.mp3",
      "delka": 35
+    },
+    "en": {
+     "soubor": "media/audio/en/olesna.mp3",
+     "delka": 37
     }
    }
   },
@@ -1770,6 +1934,10 @@
     "cs": {
      "soubor": "media/audio/luzna-muzeum.mp3",
      "delka": 20
+    },
+    "en": {
+     "soubor": "media/audio/en/luzna-muzeum.mp3",
+     "delka": 23
     }
    }
   },
@@ -1805,6 +1973,10 @@
     "cs": {
      "soubor": "media/audio/krusovice.mp3",
      "delka": 20
+    },
+    "en": {
+     "soubor": "media/audio/en/krusovice.mp3",
+     "delka": 21
     }
    }
   },
@@ -1840,6 +2012,10 @@
     "cs": {
      "soubor": "media/audio/mackova-hora.mp3",
      "delka": 35
+    },
+    "en": {
+     "soubor": "media/audio/en/mackova-hora.mp3",
+     "delka": 33
     }
    }
   },
@@ -1875,6 +2051,10 @@
     "cs": {
      "soubor": "media/audio/nove-straseci.mp3",
      "delka": 20
+    },
+    "en": {
+     "soubor": "media/audio/en/nove-straseci.mp3",
+     "delka": 21
     }
    }
   },
@@ -1910,6 +2090,10 @@
     "cs": {
      "soubor": "media/audio/kounovske-rady.mp3",
      "delka": 35
+    },
+    "en": {
+     "soubor": "media/audio/en/kounovske-rady.mp3",
+     "delka": 33
     }
    }
   },
@@ -1945,6 +2129,10 @@
     "cs": {
      "soubor": "media/audio/dzban.mp3",
      "delka": 20
+    },
+    "en": {
+     "soubor": "media/audio/en/dzban.mp3",
+     "delka": 22
     }
    }
   },
@@ -1980,6 +2168,10 @@
     "cs": {
      "soubor": "media/audio/pravda.mp3",
      "delka": 20
+    },
+    "en": {
+     "soubor": "media/audio/en/pravda.mp3",
+     "delka": 20
     }
    }
   },
@@ -2014,6 +2206,10 @@
     "cs": {
      "soubor": "media/audio/kolesovka.mp3",
      "delka": 15
+    },
+    "en": {
+     "soubor": "media/audio/en/kolesovka.mp3",
+     "delka": 16
     }
    }
   },
@@ -2049,6 +2245,10 @@
     "cs": {
      "soubor": "media/audio/svaty-hubert.mp3",
      "delka": 21
+    },
+    "en": {
+     "soubor": "media/audio/en/svaty-hubert.mp3",
+     "delka": 22
     }
    }
   },
@@ -2082,6 +2282,10 @@
    "audio": {
     "cs": {
      "soubor": "media/audio/tobiasuv-vrch.mp3",
+     "delka": 21
+    },
+    "en": {
+     "soubor": "media/audio/en/tobiasuv-vrch.mp3",
      "delka": 21
     }
    }
@@ -2130,6 +2334,10 @@
     "cs": {
      "soubor": "media/audio/dum-palackeho-72.mp3",
      "delka": 39
+    },
+    "en": {
+     "soubor": "media/audio/en/dum-palackeho-72.mp3",
+     "delka": 42
     }
    }
   },
@@ -2177,6 +2385,10 @@
     "cs": {
      "soubor": "media/audio/mestska-knihovna.mp3",
      "delka": 57
+    },
+    "en": {
+     "soubor": "media/audio/en/mestska-knihovna.mp3",
+     "delka": 61
     }
    }
   }
