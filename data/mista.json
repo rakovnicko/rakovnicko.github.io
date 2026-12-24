@@ -2433,6 +2433,45 @@
      "delka": 69
     }
    }
+  },
+  {
+   "id": "sporitelna",
+   "oblast": "mesto",
+   "kat": "pamatky",
+   "lat": 50.1040769,
+   "lon": 13.7293911,
+   "vaha": 1,
+   "poradi": 34,
+   "zastavka": 3,
+   "nazev": {
+    "cs": "Městská spořitelna",
+    "en": "Municipal Savings Bank"
+   },
+   "text": {
+    "cs": "Tmavou budovu na jižní straně náměstí postavila v roce 1934 rakovnická městská spořitelna. Navrhl ji architekt František Albert Libra, autor obchodní akademie, koupaliště a urnového háje, který pro Rakovník vypracoval i regulační plán. Stavbu provedl rakovnický stavitel Antonín Vopršal. Funkcionalistická budova nahradila dva zbořené domy, a přesto výškou ani hmotou nenarušuje řadu starých domů na náměstí. Průčelí je celé obložené leštěnými deskami tmavého mramoru, které měly působit solidně a budit důvěru. Na pilířích nad hlavní římsou stojí dvě sochy od sochaře Josefa Fojtíka, rodáka z nedalekých Žďár: vlevo Zemědělství, mladá žena s ratolestí, snad chmele, vpravo Průmysl, mladý muž s klíčem a ozubeným kolem. Hned vedle stojí starší budova spořitelny z roku 1897, dnes pošta. Librovu stavbu dnes využívá Komerční banka a od roku 1994 je kulturní památkou.",
+    "en": "The dark building on the south side of the square was built in 1934 for the Rakovník municipal savings bank. It was designed by the architect František Albert Libra, who also designed the town's business academy, swimming pool and urn grove, and drew up a development plan for Rakovník. It was built by the local builder Antonín Vopršal. The functionalist building replaced two demolished houses, yet in height and mass it respects the row of old houses on the square. The whole front is clad in polished slabs of dark marble, meant to make the bank look solid and trustworthy. On the pillars above the cornice stand two statues by the sculptor Josef Fojtík, a native of nearby Žďáry: on the left Agriculture, a young woman holding a sprig, perhaps of hops, and on the right Industry, a young man with a key and a cogwheel. The bank's older building from 1897 stands right next door and now houses the post office. Today Libra's building is used by Komerční banka, and it has been a listed monument since 1994."
+   },
+   "foto": {
+    "soubor": "sporitelna",
+    "autor": "Hedvika Šimková",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "zdroj": "https://commons.wikimedia.org/wiki/File:Husovo_n%C3%A1m._22,_Rakovn%C3%ADk_-_spo%C5%99itelna.jpg"
+   },
+   "zdroje": [
+    "https://pamatkovykatalog.cz/sporitelna-14528522",
+    "https://www.infocentrum-rakovnik.cz/mesto-rakovnik/rakovnicka-11/namesti/"
+   ],
+   "audio": {
+    "cs": {
+     "soubor": "media/audio/sporitelna.mp3",
+     "delka": 69
+    },
+    "en": {
+     "soubor": "media/audio/en/sporitelna.mp3",
+     "delka": 70
+    }
+   }
   }
  ]
 }
