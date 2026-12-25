@@ -10,13 +10,13 @@
 :root {
   color-scheme: light;
   --plocha: #f9f9f9; --karta: #fff; --text: #191919; --text-2: #666; --mrizka: #e7e7e7; --osa: #c2c2c2;
-  --okraj: rgba(11,11,11,.1); --rakovnicko: #257de0; --osm-ozdob: #f47230; --portfolio: #d23f8c;
+  --okraj: rgba(11,11,11,.1); --rakovnicko: #257de0; --osm-ozdob: #f47230; --portfolio: #d23f8c; --rakovnik-v-case: #2f8f4e;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
     --plocha: #0b0b0b; --karta: #191919; --text: #efefef; --text-2: #9c9c9c; --mrizka: #303030; --osa: #474747;
-    --okraj: rgba(255,255,255,.1); --rakovnicko: #338ced; --osm-ozdob: #e76624; --portfolio: #d23f8c;
+    --okraj: rgba(255,255,255,.1); --rakovnicko: #338ced; --osm-ozdob: #e76624; --portfolio: #d23f8c; --rakovnik-v-case: #2fa35c;
   }
 }
 * { box-sizing: border-box; }
@@ -57,6 +57,12 @@ th, td { text-align: right; padding: 5px 10px; border-bottom: 1px solid var(--mr
 th:first-child, td:first-child { text-align: left; }
 th { font-weight: 600; font-size: 13px; }
 summary { cursor: pointer; }
+.hlava a { font-size: 14px; }
+.novinka { border-top: 1px solid var(--mrizka); padding: 12px 0 4px; }
+.novinka h3 { font-size: 15px; margin: 0; }
+.novinka time { color: var(--text-2); font-size: 13px; }
+.novinka ul { margin: 6px 0 8px; padding-left: 20px; }
+.novinka li { margin: 3px 0; }
 #obsah.nacita { opacity: .5; }
 [hidden] { display: none !important; }
 @media (max-width: 520px) { .cisla { gap: 10px; } .cisla strong { font-size: 22px; } .skupina button { padding: 0 11px; } }
@@ -71,7 +77,7 @@ summary { cursor: pointer; }
       <button type="button" data-h="7">7 dní</button><button type="button" data-h="30">30 dní</button><button type="button" data-h="90">90 dní</button>
     </div>
     <div class="skupina" id="aplikace" role="group" aria-label="Aplikace">
-      <button type="button" data-h="vse">Vše</button><button type="button" data-h="rakovnicko">Rakovnicko</button><button type="button" data-h="osm-ozdob">Osm ozdob</button><button type="button" data-h="portfolio" hidden>Portfolio</button>
+      <button type="button" data-h="vse">Vše</button><button type="button" data-h="rakovnicko">Rakovnicko</button><button type="button" data-h="osm-ozdob">Osm ozdob</button><button type="button" data-h="rakovnik-v-case">Rakovník v čase</button><button type="button" data-h="portfolio" hidden>Portfolio</button>
     </div>
   </div>
   <p id="stav" class="karta" role="status">Načítám data…</p>
@@ -88,6 +94,11 @@ summary { cursor: pointer; }
     </section>
     <details class="karta"><summary>Čísla v tabulce</summary><div class="tabulka" id="tabulka"></div></details>
   </div>
+  <section class="karta" id="novinky" hidden>
+    <div class="hlava"><h2>Novinky v aplikaci Rakovník v čase</h2><a href="https://rakovnicko.github.io/Rakovnik-v-case/">Otevřít aplikaci</a></div>
+    <div id="novinky-nove"></div>
+    <details><summary>Starší novinky</summary><div id="novinky-starsi"></div></details>
+  </section>
   <button type="button" class="tl" id="nepocitat"></button>
   <p class="pozn">Osm ozdob má vlastní nastavení: <a href="https://looby00.github.io/osm-ozdob/?nepocitat=1">nepočítat toto zařízení</a>, <a href="https://looby00.github.io/osm-ozdob/?nepocitat=0">zase počítat</a>.</p>
   <p class="pozn">Návštěva je otevření aplikace. Návrat po více než 30 minutách se počítá jako nová. Časy jsou v pražském čase.</p>
@@ -95,7 +106,7 @@ summary { cursor: pointer; }
 <div id="bublina" hidden></div>
 <script>
 const $ = (s) => document.querySelector(s);
-const NAZVY = { "rakovnicko": "Rakovnicko", "osm-ozdob": "Osm ozdob", "portfolio": "Portfolio" };
+const NAZVY = { "rakovnik-v-case": "Rakovník v čase", "rakovnicko": "Rakovnicko", "osm-ozdob": "Osm ozdob", "portfolio": "Portfolio" };
 // Portfolio se ukáže, až přijde jeho první návštěva.
 const merene = () => Object.keys(NAZVY).filter((a) => a !== "portfolio" || (stav.data && stav.data.radky.some((r) => r[2] === a)));
 const stav = { obdobi: 30, aplikace: "vse", den: null, data: null };
@@ -198,6 +209,7 @@ function vykresli() {
   for (const id of ["obdobi", "aplikace"]) document.querySelectorAll(`#${id} button`).forEach((b) => b.setAttribute("aria-pressed", b.dataset.h === String(stav[id])));
   if (!stav.data) return;
   $('#aplikace [data-h="portfolio"]').hidden = !merene().includes("portfolio");
+  ukazNovinky();
   skryj();
   const dny = dnyObdobi();
   if (!dny.includes(stav.den)) stav.den = null;
@@ -255,6 +267,21 @@ async function nacti() {
   $("#obsah").classList.remove("nacita");
 }
 
+// Novinky vydává model sám se svou aktualizací, tady se jen čtou.
+let novinky = [];
+const ukazNovinky = () => { $("#novinky").hidden = !novinky.length || !["vse", "rakovnik-v-case"].includes(stav.aplikace); };
+async function nactiNovinky() {
+  try {
+    novinky = await (await fetch("../Rakovnik-v-case/novinky.json", { cache: "no-cache" })).json();
+    const polozka = (n) => el("article", { class: "novinka" }, el("h3", {}, n.nazev),
+      el("time", { datetime: n.dne }, popis(n.dne, { day: "numeric", month: "long", year: "numeric" }) + (n.cas ? `, ${n.cas}` : "")),
+      el("ul", {}, ...n.body.map((b) => el("li", {}, b))));
+    $("#novinky-nove").replaceChildren(...novinky.slice(0, 2).map(polozka));
+    $("#novinky-starsi").replaceChildren(...novinky.slice(2).map(polozka));
+    ukazNovinky();
+  } catch (e) { console.error(e); }
+}
+
 for (const id of ["obdobi", "aplikace"]) $(`#${id}`).addEventListener("click", (e) => {
   const h = e.target.closest("button")?.dataset.h;
   if (!h) return;
@@ -263,10 +290,10 @@ for (const id of ["obdobi", "aplikace"]) $(`#${id}`).addEventListener("click", (
 });
 $("#cele").addEventListener("click", () => { stav.den = null; vykresli(); });
 
-// Platí jen pro Rakovnicko, které běží na stejné doméně. Osm ozdob má odkazy ?nepocitat.
+// Platí pro Rakovnicko a Rakovník v čase, které běží na stejné doméně. Osm ozdob má odkazy ?nepocitat.
 const NEPOCITAT = "navstevy-nepocitat";
 function popisVolby() {
-  $("#nepocitat").textContent = localStorage.getItem(NEPOCITAT) ? "Rakovnicko toto zařízení nepočítá. Zase počítat" : "Nepočítat toto zařízení v Rakovnicku";
+  $("#nepocitat").textContent = localStorage.getItem(NEPOCITAT) ? "Rakovnicko a Rakovník v čase toto zařízení nepočítají. Zase počítat" : "Nepočítat toto zařízení v Rakovnicku a Rakovníku v čase";
 }
 $("#nepocitat").addEventListener("click", () => {
   if (localStorage.getItem(NEPOCITAT)) localStorage.removeItem(NEPOCITAT); else localStorage.setItem(NEPOCITAT, "1");
@@ -279,6 +306,7 @@ document.addEventListener("visibilitychange", () => { if (document.visibilitySta
 setInterval(() => { if (document.visibilityState === "visible") nacti(); }, 5 * 60 * 1000);
 vykresli();
 nacti();
+nactiNovinky();
 </script>
 </body>
 </html>
