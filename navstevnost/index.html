@@ -10,13 +10,13 @@
 :root {
   color-scheme: light;
   --plocha: #f9f9f9; --karta: #fff; --text: #191919; --text-2: #666; --mrizka: #e7e7e7; --osa: #c2c2c2;
-  --okraj: rgba(11,11,11,.1); --rakovnicko: #257de0; --osm-ozdob: #f47230;
+  --okraj: rgba(11,11,11,.1); --rakovnicko: #257de0; --osm-ozdob: #f47230; --portfolio: #d23f8c;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
     --plocha: #0b0b0b; --karta: #191919; --text: #efefef; --text-2: #9c9c9c; --mrizka: #303030; --osa: #474747;
-    --okraj: rgba(255,255,255,.1); --rakovnicko: #338ced; --osm-ozdob: #e76624;
+    --okraj: rgba(255,255,255,.1); --rakovnicko: #338ced; --osm-ozdob: #e76624; --portfolio: #d23f8c;
   }
 }
 * { box-sizing: border-box; }
@@ -25,7 +25,7 @@ main { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; }
 h1 { font-size: 24px; margin: 0 0 16px; }
 h2 { font-size: 16px; margin: 0; }
 .filtry { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
-.skupina { display: flex; border: 1px solid var(--osa); border-radius: 8px; overflow: hidden; background: var(--karta); }
+.skupina { display: flex; flex-wrap: wrap; border: 1px solid var(--osa); border-radius: 8px; overflow: hidden; background: var(--karta); }
 .skupina button { border: 0; background: none; color: var(--text); font: inherit; padding: 0 13px; min-height: 40px; cursor: pointer; }
 .skupina button + button { border-left: 1px solid var(--osa); }
 .skupina button[aria-pressed="true"] { background: var(--text); color: var(--karta); font-weight: 600; }
@@ -71,7 +71,7 @@ summary { cursor: pointer; }
       <button type="button" data-h="7">7 dní</button><button type="button" data-h="30">30 dní</button><button type="button" data-h="90">90 dní</button>
     </div>
     <div class="skupina" id="aplikace" role="group" aria-label="Aplikace">
-      <button type="button" data-h="vse">Obě</button><button type="button" data-h="rakovnicko">Rakovnicko</button><button type="button" data-h="osm-ozdob">Osm ozdob</button>
+      <button type="button" data-h="vse">Vše</button><button type="button" data-h="rakovnicko">Rakovnicko</button><button type="button" data-h="osm-ozdob">Osm ozdob</button><button type="button" data-h="portfolio" hidden>Portfolio</button>
     </div>
   </div>
   <p id="stav" class="karta" role="status">Načítám data…</p>
@@ -95,7 +95,9 @@ summary { cursor: pointer; }
 <div id="bublina" hidden></div>
 <script>
 const $ = (s) => document.querySelector(s);
-const NAZVY = { "rakovnicko": "Rakovnicko", "osm-ozdob": "Osm ozdob" };
+const NAZVY = { "rakovnicko": "Rakovnicko", "osm-ozdob": "Osm ozdob", "portfolio": "Portfolio" };
+// Portfolio se ukáže, až přijde jeho první návštěva.
+const merene = () => Object.keys(NAZVY).filter((a) => a !== "portfolio" || (stav.data && stav.data.radky.some((r) => r[2] === a)));
 const stav = { obdobi: 30, aplikace: "vse", den: null, data: null };
 const cislo = (n) => n.toLocaleString("cs-CZ");
 const datum = (d) => new Date(d + "T12:00:00Z");
@@ -103,9 +105,9 @@ const popis = (d, volby) => datum(d).toLocaleDateString("cs-CZ", { timeZone: "UT
 const kratce = (d) => popis(d, { day: "numeric", month: "numeric" });
 const dlouze = (d) => popis(d, { weekday: "long", day: "numeric", month: "numeric" });
 const posun = (d, o) => new Date(datum(d).getTime() + o * 86400000).toISOString().slice(0, 10);
-const rady = () => (stav.aplikace === "vse" ? Object.keys(NAZVY) : [stav.aplikace]);
+const rady = () => (stav.aplikace === "vse" ? merene() : [stav.aplikace]);
 const soucet = (b) => rady().reduce((s, a) => s + b[a], 0);
-const prazdny = () => ({ "rakovnicko": 0, "osm-ozdob": 0 });
+const prazdny = () => Object.fromEntries(Object.keys(NAZVY).map((a) => [a, 0]));
 
 function el(jmeno, vlastnosti = {}, ...deti) {
   const svg = ["svg", "g", "path", "rect", "line", "text"].includes(jmeno);
@@ -195,6 +197,7 @@ function skryj() { $("#bublina").hidden = true; }
 function vykresli() {
   for (const id of ["obdobi", "aplikace"]) document.querySelectorAll(`#${id} button`).forEach((b) => b.setAttribute("aria-pressed", b.dataset.h === String(stav[id])));
   if (!stav.data) return;
+  $('#aplikace [data-h="portfolio"]').hidden = !merene().includes("portfolio");
   skryj();
   const dny = dnyObdobi();
   if (!dny.includes(stav.den)) stav.den = null;
