@@ -186,18 +186,18 @@
     "https://pamatkovykatalog.cz/"
    ],
    "kdysi": {
-    "soubor": "dum-husovo-55-5",
-    "w": 1012,
-    "h": 1147,
+    "soubor": "dum-husovo-55-8",
+    "w": 1162,
+    "h": 1360,
     "obdobi": {
-     "cs": "kresba renesanční podoby před přestavbou v 80. letech 19. století",
-     "en": "drawing of the Renaissance front before the 1880s rebuilding"
+     "cs": "přelom 19. a 20. století",
+     "en": "turn of the 19th and 20th century"
     },
     "stary": {
      "autor": "z archivu Jiřího Petrboka"
     },
     "dnes": {
-     "autor": "Google Street View"
+     "autor": "zaslal Jiří Petrbok"
     }
    },
    "audio": {
@@ -533,22 +533,18 @@
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/zakosteli/"
    ],
    "kdysi": {
-    "soubor": "zvonice-4",
-    "w": 1200,
-    "h": 1595,
+    "soubor": "zvonice-8",
+    "w": 1194,
+    "h": 1522,
     "obdobi": {
-     "cs": "počátek 20. století (odhad)",
-     "en": "early 20th century (estimate)"
+     "cs": "přelom 19. a 20. století",
+     "en": "turn of the 19th and 20th century"
     },
     "stary": {
      "autor": "z archivu Jiřího Petrboka"
     },
     "dnes": {
-     "autor": "Hedvika Šimková",
-     "rok": "2022",
-     "zdroj": "https://commons.wikimedia.org/wiki/File:Zvonice_Rakovn%C3%ADk_01.jpg",
-     "licence": "CC BY-SA 4.0",
-     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+     "autor": "zaslal Jiří Petrbok"
     }
    },
    "audio": {
@@ -721,6 +717,21 @@
    "zdroje": [
     "https://www.infocentrum-rakovnik.cz/mesto-a-okoli/mesto-rakovnik/rakovnicka-11/gymnazium/"
    ],
+   "kdysi": {
+    "soubor": "gymnazium-8",
+    "w": 1184,
+    "h": 880,
+    "obdobi": {
+     "cs": "přelom 19. a 20. století",
+     "en": "turn of the 19th and 20th century"
+    },
+    "stary": {
+     "autor": "z archivu Jiřího Petrboka"
+    },
+    "dnes": {
+     "autor": "zaslal Jiří Petrbok"
+    }
+   },
    "audio": {
     "cs": {
      "soubor": "media/audio/gymnazium.mp3",
